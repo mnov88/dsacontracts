@@ -1,124 +1,124 @@
 [BTC
 
-$83,377.21
+$76,843.59
 
 \-
 
-0.11%](https://www.coindesk.com/price/bitcoin "View price details")[ETH
+7.31%](https://www.coindesk.com/price/bitcoin "View price details")[ETH
 
-$1,809.07
-
-\-
-
-0.01%](https://www.coindesk.com/price/ethereum "View price details")[USDT
-
-$0.9998
-
-+
-
-0.01%](https://www.coindesk.com/price/tether "View price details")[XRP
-
-$2.1293
+$1,541.28
 
 \-
 
-0.27%](https://www.coindesk.com/price/xrp "View price details")[BNB
+14.05%](https://www.coindesk.com/price/ethereum "View price details")[USDT
 
-$592.44
-
-\-
-
-0.23%](https://www.coindesk.com/price/binance-coin "View price details")[SOL
-
-$120.19
+$0.9993
 
 \-
 
-0.49%](https://www.coindesk.com/price/solana "View price details")[USDC
+0.04%](https://www.coindesk.com/price/tether "View price details")[XRP
 
-$1.0002
-
-+
-
-0.02%](https://www.coindesk.com/price/usd-coin "View price details")[DOGE
-
-$0.1675
+$1.7761
 
 \-
 
-0.68%](https://www.coindesk.com/price/dogecoin "View price details")[ADA
+15.93%](https://www.coindesk.com/price/xrp "View price details")[BNB
 
-$0.6464
-
-\-
-
-1.41%](https://www.coindesk.com/price/cardano "View price details")[TRX
-
-$0.2365
+$543.95
 
 \-
 
-0.41%](https://www.coindesk.com/price/tron "View price details")[LEO
+7.73%](https://www.coindesk.com/price/binance-coin "View price details")[USDC
 
-$9.1514
-
-\-
-
-0.79%](https://www.coindesk.com/price/unus-sed-leo "View price details")[LINK
-
-$12.79
+$1.0001
 
 \-
 
-0.30%](https://www.coindesk.com/price/chainlink "View price details")[TON
+0.01%](https://www.coindesk.com/price/usd-coin "View price details")[SOL
 
-$3.2596
-
-\-
-
-1.57%](https://www.coindesk.com/price/toncoin "View price details")[XLM
-
-$0.2522
+$101.82
 
 \-
 
-2.06%](https://www.coindesk.com/price/xlm "View price details")[SHIB
+14.59%](https://www.coindesk.com/price/solana "View price details")[TRX
 
-$0.0₄1228
-
-\-
-
-0.35%](https://www.coindesk.com/price/shiba-inu "View price details")[AVAX
-
-$17.42
+$0.2256
 
 \-
 
-3.97%](https://www.coindesk.com/price/avax "View price details")[SUI
+4.61%](https://www.coindesk.com/price/tron "View price details")[DOGE
 
-$2.1862
-
-\-
-
-2.06%](https://www.coindesk.com/price/sui "View price details")[HBAR
-
-$0.1600
+$0.1411
 
 \-
 
-1.52%](https://www.coindesk.com/price/hbar "View price details")[LTC
+14.83%](https://www.coindesk.com/price/dogecoin "View price details")[ADA
 
-$82.48
-
-\-
-
-1.89%](https://www.coindesk.com/price/ltc "View price details")[OM
-
-$6.2310
+$0.5492
 
 \-
 
-0.66%](https://www.coindesk.com/price/om "View price details")
+13.96%](https://www.coindesk.com/price/cardano "View price details")[LEO
+
+$8.9191
+
+\-
+
+2.61%](https://www.coindesk.com/price/unus-sed-leo "View price details")[TON
+
+$3.0491
+
+\-
+
+6.65%](https://www.coindesk.com/price/toncoin "View price details")[LINK
+
+$10.92
+
+\-
+
+13.47%](https://www.coindesk.com/price/chainlink "View price details")[AVAX
+
+$15.86
+
+\-
+
+7.89%](https://www.coindesk.com/price/avax "View price details")[XLM
+
+$0.2110
+
+\-
+
+15.51%](https://www.coindesk.com/price/xlm "View price details")[SHIB
+
+$0.0₄1099
+
+\-
+
+9.66%](https://www.coindesk.com/price/shiba-inu "View price details")[SUI
+
+$1.8610
+
+\-
+
+13.30%](https://www.coindesk.com/price/sui "View price details")[OM
+
+$5.9575
+
+\-
+
+4.29%](https://www.coindesk.com/price/om "View price details")[HBAR
+
+$0.1338
+
+\-
+
+15.10%](https://www.coindesk.com/price/hbar "View price details")[BCH
+
+$264.72
+
+\-
+
+10.15%](https://www.coindesk.com/price/bitcoin-cash "View price details")
 
 [Sign Up](https://www.coindesk.com/api/auth/login?returnTo=https%3A%2F%2Fwww.coindesk.com%2Fethics&screen_hint=signup&reg_module=navigation "Sign up for a free CoinDesk account")
 
@@ -242,7 +242,7 @@ English
 
 Select Language
 
-[English en](https://www.coindesk.com/ethics)[Español es](https://www.coindesk.com/es/ethics)[Français fr](https://www.coindesk.com/fr/ethics)[Filipino fil](https://www.coindesk.com/fil/ethics)[Italiano it](https://www.coindesk.com/it/ethics)[Português pt-br](https://www.coindesk.com/pt-br/ethics)[Русский ru](https://www.coindesk.com/ru/ethics)[Українська uk](https://www.coindesk.com/uk/ethics)
+[English en](https://www.coindesk.com/ethics)[Español es](https://www.coindesk.com/es/ethics)[Filipino fil](https://www.coindesk.com/fil/ethics)[Français fr](https://www.coindesk.com/fr/ethics)[Italiano it](https://www.coindesk.com/it/ethics)[Português pt-br](https://www.coindesk.com/pt-br/ethics)[Русский ru](https://www.coindesk.com/ru/ethics)[Українська uk](https://www.coindesk.com/uk/ethics)
 
 [![Logo](/_next/image?url=https%3A%2F%2Fcoindesk-next-327l7rzkg-coindesk.vercel.app%2F_next%2Fstatic%2Fmedia%2Fcoindesk-logo.68661da3.png&w=384&q=75)](https://www.coindesk.com/)
 
