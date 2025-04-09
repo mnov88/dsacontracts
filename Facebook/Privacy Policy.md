@@ -3,7 +3,7 @@
 Politique de confidentialité
 ----------------------------
 
-Utilisation des informations pour l’IA chez Meta À la suite de commentaires émis par des organismes de régulation, nous continuons de reporter nos projets d’utilisation de vos informations des produits Meta afin de développer et d’améliorer l’[IA chez Meta](https://www.facebook.com/privacy/genai). Nous vous tiendrons au courant avant de commencer à utiliser vos informations à cet effet. Nous vous expliquerons également comment vous pouvez exercer votre droit d’opposition. Autres mises à jour Nous avons mis à jour notre Politique de confidentialité le 7 avril 2025. [Consulter notre politique précédente.](https://fr-fr.facebook.com/privacy/policy/version/25238980265745528/)
+Utilisation des informations pour l’IA chez Meta À la suite de commentaires émis par des organismes de régulation, nous continuons de reporter nos projets d’utilisation de vos informations des produits Meta afin de développer et d’améliorer l’[IA chez Meta](https://www.facebook.com/privacy/genai). Nous vous tiendrons au courant avant de commencer à utiliser vos informations à cet effet. Nous vous expliquerons également comment vous pouvez exercer votre droit d’opposition. Autres mises à jour Nous avons mis à jour notre Politique de confidentialité le 7 avril 2025. [Consulter notre politique précédente.](https://fr-fr.facebook.com/privacy/policy/version/8810742435690564/)
 
 Qu’est-ce que la Politique de confidentialité et que couvre-t-elle ?
 
