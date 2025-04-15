@@ -35,7 +35,7 @@ All LibraryThing members have access to their own Member [Privacy Center](https:
 
 * Subscription settings for different types of LibraryThing emails
 * Review-sharing preferences
-* EU or non-EU residency
+* EEA or non-EEA residency
 * Display preferences for name, location and other non-required fields
 * Application-sharing preferences, such as to Facebook and Twitter
 * Export and download account data (incomplete as of June 8, 2018)
