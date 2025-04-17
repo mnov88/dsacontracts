@@ -1,16 +1,16 @@
 [BTC
 
-$83,360.86
+$84,449.78
 
-\-
++
 
-2.38%](https://www.coindesk.com/price/bitcoin "View price details")[ETH
+0.94%](https://www.coindesk.com/price/bitcoin "View price details")[ETH
 
-$1,571.57
+$1,603.88
 
-\-
++
 
-3.99%](https://www.coindesk.com/price/ethereum "View price details")[USDT
+1.77%](https://www.coindesk.com/price/ethereum "View price details")[USDT
 
 $0.9999
 
@@ -18,107 +18,107 @@ $0.9999
 
 0.01%](https://www.coindesk.com/price/tether "View price details")[XRP
 
-$2.0650
-
-\-
-
-3.24%](https://www.coindesk.com/price/xrp "View price details")[BNB
-
-$580.15
-
-\-
-
-1.38%](https://www.coindesk.com/price/binance-coin "View price details")[SOL
-
-$125.49
-
-\-
-
-4.28%](https://www.coindesk.com/price/solana "View price details")[USDC
-
-$0.9999
+$2.1064
 
 +
 
-0.01%](https://www.coindesk.com/price/usd-coin "View price details")[TRX
+1.38%](https://www.coindesk.com/price/xrp "View price details")[BNB
 
-$0.2522
+$582.25
 
 +
 
-0.11%](https://www.coindesk.com/price/tron "View price details")[DOGE
+0.36%](https://www.coindesk.com/price/binance-coin "View price details")[SOL
 
-$0.1539
+$133.73
 
-\-
++
 
-3.20%](https://www.coindesk.com/price/dogecoin "View price details")[ADA
+5.98%](https://www.coindesk.com/price/solana "View price details")[USDC
 
-$0.6064
+$1.0000
 
-\-
++
 
-5.16%](https://www.coindesk.com/price/cardano "View price details")[LEO
+0.01%](https://www.coindesk.com/price/usd-coin "View price details")[DOGE
 
-$9.3705
+$0.1575
 
-\-
++
 
-0.72%](https://www.coindesk.com/price/unus-sed-leo "View price details")[LINK
+2.03%](https://www.coindesk.com/price/dogecoin "View price details")[TRX
 
-$12.24
-
-\-
-
-3.06%](https://www.coindesk.com/price/chainlink "View price details")[AVAX
-
-$18.79
+$0.2452
 
 \-
 
-5.68%](https://www.coindesk.com/price/avax "View price details")[XLM
+2.97%](https://www.coindesk.com/price/tron "View price details")[ADA
 
-$0.2340
+$0.6212
+
++
+
+2.00%](https://www.coindesk.com/price/cardano "View price details")[LEO
+
+$9.4451
+
++
+
+0.88%](https://www.coindesk.com/price/unus-sed-leo "View price details")[LINK
+
+$12.63
+
++
+
+2.82%](https://www.coindesk.com/price/chainlink "View price details")[AVAX
+
+$19.34
+
++
+
+2.63%](https://www.coindesk.com/price/avax "View price details")[TON
+
+$2.9641
+
++
+
+3.42%](https://www.coindesk.com/price/toncoin "View price details")[XLM
+
+$0.2395
+
++
+
+2.18%](https://www.coindesk.com/price/xlm "View price details")[SHIB
+
+$0.0₄1204
+
++
+
+2.61%](https://www.coindesk.com/price/shiba-inu "View price details")[SUI
+
+$2.1038
 
 \-
 
-2.50%](https://www.coindesk.com/price/xlm "View price details")[TON
+0.18%](https://www.coindesk.com/price/sui "View price details")[HBAR
 
-$2.8516
+$0.1597
 
-\-
++
 
-2.39%](https://www.coindesk.com/price/toncoin "View price details")[SHIB
+1.14%](https://www.coindesk.com/price/hbar "View price details")[BCH
 
-$0.0₄1167
+$335.71
 
-\-
++
 
-1.96%](https://www.coindesk.com/price/shiba-inu "View price details")[SUI
+4.11%](https://www.coindesk.com/price/bitcoin-cash "View price details")[LTC
 
-$2.0853
-
-\-
-
-4.63%](https://www.coindesk.com/price/sui "View price details")[HBAR
-
-$0.1569
+$75.40
 
 \-
 
-5.65%](https://www.coindesk.com/price/hbar "View price details")[BCH
-
-$321.04
-
-\-
-
-3.45%](https://www.coindesk.com/price/bitcoin-cash "View price details")[LTC
-
-$75.80
-
-\-
-
-2.66%](https://www.coindesk.com/price/ltc "View price details")
+0.98%](https://www.coindesk.com/price/ltc "View price details")
 
 [Sign Up](https://www.coindesk.com/api/auth/login?returnTo=https%3A%2F%2Fwww.coindesk.com%2Fterms&screen_hint=signup&reg_module=navigation "Sign up for a free CoinDesk account")
 
