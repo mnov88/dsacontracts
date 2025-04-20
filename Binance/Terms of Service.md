@@ -820,4 +820,4 @@ k. an event which significantly disrupts the market for Digital Assets, which co
 
 **Improper Intent** means Binance reasonably determines that there may be actual or suspected market manipulation and market abuse on your part, including (without limitation), capitalising on opportunities where the executable price of a Transaction does not reflect prevailing market rates, or taking unfair advantage of the way in which Binance offers prices.
 
-**Instruction** means any instruction, request, or order given to Binance by you or a
+**Instruction** means any instruction, request, or order given to Binance by you or a P
