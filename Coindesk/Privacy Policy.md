@@ -1,124 +1,124 @@
 [BTC
 
-$87,508.20
+$88,380.85
 
 +
 
-3.12%](https://www.coindesk.com/price/bitcoin "View price details")[ETH
+1.01%](https://www.coindesk.com/price/bitcoin "View price details")[ETH
 
-$1,648.61
-
-+
-
-2.68%](https://www.coindesk.com/price/ethereum "View price details")[USDT
-
-$0.9996
+$1,584.55
 
 \-
 
-0.01%](https://www.coindesk.com/price/tether "View price details")[XRP
+3.83%](https://www.coindesk.com/price/ethereum "View price details")[USDT
 
-$2.1356
-
-+
-
-2.98%](https://www.coindesk.com/price/xrp "View price details")[BNB
-
-$607.51
+$0.9998
 
 +
 
-2.35%](https://www.coindesk.com/price/binance-coin "View price details")[SOL
+0.02%](https://www.coindesk.com/price/tether "View price details")[XRP
 
-$141.03
-
-+
-
-0.79%](https://www.coindesk.com/price/solana "View price details")[USDC
-
-$0.9997
+$2.0866
 
 \-
 
-0.02%](https://www.coindesk.com/price/usd-coin "View price details")[DOGE
+2.16%](https://www.coindesk.com/price/xrp "View price details")[BNB
 
-$0.1621
+$601.78
 
-+
+\-
 
-2.62%](https://www.coindesk.com/price/dogecoin "View price details")[ADA
+0.72%](https://www.coindesk.com/price/binance-coin "View price details")[SOL
 
-$0.6451
+$139.68
 
-+
+\-
 
-2.81%](https://www.coindesk.com/price/cardano "View price details")[TRX
+0.90%](https://www.coindesk.com/price/solana "View price details")[USDC
 
-$0.2443
-
-+
-
-0.80%](https://www.coindesk.com/price/tron "View price details")[LINK
-
-$13.58
+$0.9998
 
 +
 
-4.58%](https://www.coindesk.com/price/chainlink "View price details")[LEO
+0.03%](https://www.coindesk.com/price/usd-coin "View price details")[DOGE
 
-$9.3969
+$0.1617
 
-+
+\-
 
-0.78%](https://www.coindesk.com/price/unus-sed-leo "View price details")[AVAX
+0.25%](https://www.coindesk.com/price/dogecoin "View price details")[TRX
 
-$20.28
-
-+
-
-2.67%](https://www.coindesk.com/price/avax "View price details")[XLM
-
-$0.2549
+$0.2468
 
 +
 
-3.92%](https://www.coindesk.com/price/xlm "View price details")[TON
+0.90%](https://www.coindesk.com/price/tron "View price details")[ADA
 
-$3.0343
+$0.6283
+
+\-
+
+2.47%](https://www.coindesk.com/price/cardano "View price details")[LINK
+
+$13.15
+
+\-
+
+3.34%](https://www.coindesk.com/price/chainlink "View price details")[LEO
+
+$9.1670
+
+\-
+
+2.39%](https://www.coindesk.com/price/unus-sed-leo "View price details")[AVAX
+
+$19.97
+
+\-
+
+2.33%](https://www.coindesk.com/price/avax "View price details")[XLM
+
+$0.2461
+
+\-
+
+4.13%](https://www.coindesk.com/price/xlm "View price details")[TON
+
+$2.9360
+
+\-
+
+3.79%](https://www.coindesk.com/price/toncoin "View price details")[SUI
+
+$2.2508
+
+\-
+
+0.02%](https://www.coindesk.com/price/sui "View price details")[SHIB
+
+$0.0₄1243
+
+\-
+
+2.12%](https://www.coindesk.com/price/shiba-inu "View price details")[HBAR
+
+$0.1720
+
+\-
+
+0.43%](https://www.coindesk.com/price/hbar "View price details")[BCH
+
+$347.23
 
 +
 
-1.37%](https://www.coindesk.com/price/toncoin "View price details")[SHIB
+2.36%](https://www.coindesk.com/price/bitcoin-cash "View price details")[HYPE
 
-$0.0₄1277
-
-+
-
-2.58%](https://www.coindesk.com/price/shiba-inu "View price details")[SUI
-
-$2.2432
+$18.35
 
 +
 
-4.87%](https://www.coindesk.com/price/sui "View price details")[HBAR
-
-$0.1723
-
-+
-
-4.49%](https://www.coindesk.com/price/hbar "View price details")[BCH
-
-$339.13
-
-+
-
-0.61%](https://www.coindesk.com/price/bitcoin-cash "View price details")[HYPE
-
-$18.27
-
-+
-
-1.41%](https://www.coindesk.com/price/hype "View price details")
+1.49%](https://www.coindesk.com/price/hype "View price details")
 
 * [News](https://www.coindesk.com/)
     
@@ -244,7 +244,7 @@ Select Language
 
 [](https://www.coindesk.com/search)
 
-[![Logo](/_next/image?url=https%3A%2F%2Fcoindesk-next-f5owmjxpu-coindesk.vercel.app%2F_next%2Fstatic%2Fmedia%2Fcoindesk-logo.68661da3.png&w=384&q=75)](https://www.coindesk.com/)
+[![Logo](/_next/image?url=https%3A%2F%2Fcoindesk-next-n4dmxvz3e-coindesk.vercel.app%2F_next%2Fstatic%2Fmedia%2Fcoindesk-logo.68661da3.png&w=384&q=75)](https://www.coindesk.com/)
 
 * [News](https://www.coindesk.com/)
 * [Prices](https://www.coindesk.com/price)
