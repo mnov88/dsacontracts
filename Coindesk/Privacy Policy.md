@@ -1,124 +1,124 @@
 [BTC
 
-$92,597.23
-
-\-
-
-1.14%](https://www.coindesk.com/price/bitcoin "View price details")[ETH
-
-$1,771.74
-
-\-
-
-1.01%](https://www.coindesk.com/price/ethereum "View price details")[USDT
-
-$1.0002
-
-\-
-
-0.00%](https://www.coindesk.com/price/tether "View price details")[XRP
-
-$2.1763
-
-\-
-
-3.07%](https://www.coindesk.com/price/xrp "View price details")[BNB
-
-$604.95
-
-\-
-
-2.04%](https://www.coindesk.com/price/binance-coin "View price details")[SOL
-
-$148.45
-
-\-
-
-1.58%](https://www.coindesk.com/price/solana "View price details")[USDC
-
-$0.9999
+$93,369.51
 
 +
 
-0.00%](https://www.coindesk.com/price/usd-coin "View price details")[DOGE
+0.91%](https://www.coindesk.com/price/bitcoin "View price details")[ETH
 
-$0.1738
+$1,771.07
 
 \-
+
+0.04%](https://www.coindesk.com/price/ethereum "View price details")[USDT
+
+$1.0004
+
++
+
+0.02%](https://www.coindesk.com/price/tether "View price details")[XRP
+
+$2.1895
+
++
+
+0.81%](https://www.coindesk.com/price/xrp "View price details")[BNB
+
+$606.40
+
++
+
+0.22%](https://www.coindesk.com/price/binance-coin "View price details")[SOL
+
+$152.24
+
++
+
+2.62%](https://www.coindesk.com/price/solana "View price details")[USDC
+
+$1.0000
+
++
+
+0.02%](https://www.coindesk.com/price/usd-coin "View price details")[DOGE
+
+$0.1807
+
++
 
 4.19%](https://www.coindesk.com/price/dogecoin "View price details")[ADA
 
-$0.6858
-
-\-
-
-1.30%](https://www.coindesk.com/price/cardano "View price details")[TRX
-
-$0.2437
-
-\-
-
-1.68%](https://www.coindesk.com/price/tron "View price details")[SUI
-
-$3.0429
+$0.7136
 
 +
 
-3.78%](https://www.coindesk.com/price/sui "View price details")[LINK
+4.18%](https://www.coindesk.com/price/cardano "View price details")[TRX
 
-$14.52
-
-\-
-
-0.66%](https://www.coindesk.com/price/chainlink "View price details")[AVAX
-
-$22.03
-
-\-
-
-2.70%](https://www.coindesk.com/price/avax "View price details")[LEO
-
-$9.2242
+$0.2434
 
 +
 
-1.65%](https://www.coindesk.com/price/unus-sed-leo "View price details")[XLM
+0.20%](https://www.coindesk.com/price/tron "View price details")[SUI
 
-$0.2633
-
-\-
-
-1.76%](https://www.coindesk.com/price/xlm "View price details")[TON
-
-$3.1247
+$3.4934
 
 +
 
-0.46%](https://www.coindesk.com/price/toncoin "View price details")[SHIB
+14.27%](https://www.coindesk.com/price/sui "View price details")[LINK
 
-$0.0₄1323
+$15.00
 
-\-
++
 
-3.52%](https://www.coindesk.com/price/shiba-inu "View price details")[HBAR
+3.74%](https://www.coindesk.com/price/chainlink "View price details")[AVAX
 
-$0.1802
+$22.18
 
-\-
++
 
-2.36%](https://www.coindesk.com/price/hbar "View price details")[BCH
+0.60%](https://www.coindesk.com/price/avax "View price details")[XLM
 
-$358.24
+$0.2790
 
-\-
++
 
-0.29%](https://www.coindesk.com/price/bitcoin-cash "View price details")[LTC
+5.84%](https://www.coindesk.com/price/xlm "View price details")[LEO
 
-$82.63
+$9.2487
 
-\-
++
 
-1.75%](https://www.coindesk.com/price/ltc "View price details")
+0.38%](https://www.coindesk.com/price/unus-sed-leo "View price details")[SHIB
+
+$0.0₄1393
+
++
+
+5.09%](https://www.coindesk.com/price/shiba-inu "View price details")[TON
+
+$3.2317
+
++
+
+3.31%](https://www.coindesk.com/price/toncoin "View price details")[HBAR
+
+$0.1875
+
++
+
+5.08%](https://www.coindesk.com/price/hbar "View price details")[BCH
+
+$361.80
+
++
+
+0.88%](https://www.coindesk.com/price/bitcoin-cash "View price details")[LTC
+
+$84.14
+
++
+
+2.04%](https://www.coindesk.com/price/ltc "View price details")
 
 * [News](https://www.coindesk.com/)
     
@@ -166,7 +166,7 @@ $82.63
     * [Insights & Announcements](https://indices.coindesk.com/insights-and-announcements)
     * [Documentation & Governance](https://indices.coindesk.com/documentation-and-governance)
     
-* [Research](https://www.coindesk.com/research)
+* [Research](https://data.coindesk.com/reports)
     
     Back to menu
     
@@ -177,6 +177,9 @@ $82.63
     Back to menu
     
     Consensus
+    
+    * [Consensus Toronto](https://consensus2025.coindesk.com/)
+    * [Toronto Coverage](https://www.coindesk.com/consensus-toronto-2025-coverage)
     
 * [Sponsored](https://www.coindesk.com/sponsored-content)
     
@@ -250,7 +253,7 @@ Select Language
 * [Prices](https://www.coindesk.com/price)
 * [Data](https://data.coindesk.com/)
 * [Indices](https://indices.coindesk.com/)
-* [Research](https://www.coindesk.com/research)
+* [Research](https://data.coindesk.com/reports)
 * [Consensus](https://consensus2025.coindesk.com/)
 * [Sponsored](https://www.coindesk.com/sponsored-content)
 
