@@ -866,25 +866,4 @@ c. any other security incident (including a cyber-security attack) affecting you
 
 **Trade Marks** means the Intellectual Property Rights in the trade marks, service marks and logos used and displayed on or through the Platform, the Sites and/or the Binance Services.
 
-**Transaction** means selling, purchasing, or entering into any other type of transactions, or agreeing to sell, purchase or enter into any other type of transactions involving Digital Asset(s), their derivatives, other asset(s) or product(s) as Binance may from time to time permit to be carried out on the Platform, and transferring Digital Assets or Fiat Currency into or out of your Binance Account.
-
-**User IP** means the Intellectual Property Rights owned by or licensed to you as at the date of these Terms and any other Intellectual Property Rights owned or acquired by or licensed to you after the date of these Terms, excluding Binance IP. 
-
-**User Materials** means the Intellectual Property Rights in any reviews, posts, information, data, and comments you or other users provide to us on the Sites (through our “Contact Us” pages or otherwise), the Platform, through use of Binance Services, or otherwise.
-
-**Website** means the website located at [www.binance.com](http://www.binance.com/). 
-
-**Product Terms**
-
-Please note, some products may not be available in your location..
-
-|     |     |     |
-| --- | --- | --- |
-| [Auto-Invest](https://www.binance.com/en/terms-autoinvest) | [BLVT](https://www.binance.com/en/leveraged-tokens/agreement) | [Cloud Mining](https://www.binance.com/en/terms-cloud-mining) |
-| [Convert](https://www.binance.com/en/terms-convert) | [Crypto Loan](https://www.binance.com/en/terms-crypto-loans) | [ETH Staking](https://www.binance.com/en/terms-ETH-2-0-staking) |
-| [Fiat](https://www.binance.com/en/legal/terms-fiat) | [Fixed Rate Loan](https://www.binance.com/en/about-legal/terms-fixed-rate-loan) | [Futures](https://www.binance.com/en/binance-futures-services-agreement) |
-| [Gift Card](https://www.binance.com/en/legal/terms-gift-card) | [Launchpool](https://www.binance.com/en/about-legal/terms-launchpool) | [Megadrop](https://www.binance.com/en/about-legal/terms-megadrop) |
-| [Mining Pool](https://www.binance.com/en/terms-binance-pool) | [NFT Staking](https://www.binance.com/en/legal/terms-nft-staking) | [On Chain Yields](https://www.binance.com/en/about-legal/terms-on-chain-yields) |
-| [Options](https://www.binance.com/en/legal/terms-options) | [OTC Terms](https://www.binance.com/en/terms-otc) | [Pay](https://www.binance.com/en/legal/terms-pay) |
-| [P2P](https://www.binance.com/en/terms-p2p) | [Simple Earn](https://www.binance.com/en/terms-simple-earn) | [Sol Staking](https://www.binance.com/en/about-legal/terms-sol-staking) |
-| [Spot](https://www.binance.com/en/terms-spot) | [Swap](https://www.binance.com/en/terms-swap-farming) | [Web3 Wallet](https://www.binance.com/en/defiwallet/term-of-use) |
+**Transaction** means selling, purchasing, or entering into any other type of transactions, or agreeing to sell, purchase or enter
