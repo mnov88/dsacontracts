@@ -2,9 +2,9 @@ General Motors
 U.S. Consumer Privacy Statement
 ================================================
 
-Last updated: September 25, 2024
+Last updated: May 5, 2025
 
-[View and print](https://www.gm.com/content/dam/company/docs/us/en/gmcom/privacy-statement/GM_US_Consumer_Privacy_Statement.pdf) our entire U.S. Consumer Privacy Statement (PDF)
+[View and print](https://www.gm.com/content/dam/company/docs/us/en/gmcom/privacy-statement/GM_US_Consumer_Privacy_Statement_May_2025.pdf) our entire U.S. Consumer Privacy Statement (PDF)
 
 ### We envision a world with zero crashes, zero emissions and zero congestion. To achieve this bold vision, evolve our vehicles, and create safer experiences for you and others, we collect information about you and the world around you that we need to power the products and services we offer, to improve your experience in your vehicle, and to advance future technologies like electric vehicles and autonomous driving.
 
@@ -41,10 +41,10 @@ What this Privacy Statement covers
 **This Privacy Statement does not apply to products or services offered by GM Financial, General Motors Insurance, or Cruise. Please review their privacy statements available on their websites.
 
 **GM dealers  
-**Dealers that sell or lease GM vehicles are separate legal entities from GM with their own privacy practices. This Privacy Statement does not apply to any GM dealer and its collection, use, or sharing of Personal Information. We encourage you to contact your GM dealer if you have questions about its privacy practices.
+**Dealers that sell or lease GM vehicles are separate legal entities from GM with their own privacy practices. This Privacy Statement does not apply to any GM dealer's collection, use or disclosure of Personal Information. We encourage you to contact your GM dealer if you have questions about its privacy practices.
 
 **Third-party services  
-**Through the use of GM products and services, you may be able to access third party services, applications, and websites not offered or controlled by GM. These may be available to you on your vehicle, such as your carrier data plan, navigation services, or apps available to download such as through an app store on your connected vehicle. We recommend that you review the privacy disclosures and permissions of these third-party services before using them or providing Personal Information to them. Unless otherwise expressly stated by GM, this Privacy Statement does not apply to your use of these third-party services or any Personal Information third-party services may collect, use, or disclose.
+**Through the use of GM products and services, you may be able to access third-party services, applications, and websites not offered or controlled by GM. These may be available to you on your vehicle, such as your carrier data plan, navigation services, or apps available to download such as through an app store on your connected vehicle. We recommend that you review the privacy disclosures and permissions of these third-party services before using them or providing Personal Information to them. Unless otherwise expressly stated by GM, this Privacy Statement does not apply to your use of these third-party services or any Personal Information third-party services may collect, use, or disclose.
 
 **GM employees and candidates for employment  
 **Candidates for employment at GM have a separate privacy statement and should visit [https://search-careers.gm.com/en/privacy/](https://search-careers.gm.com/en/privacy/) to learn more. Current and former GM employees can find the privacy statement applicable to their relationship with GM on the company intranet site or via their human resources representative.
@@ -55,7 +55,7 @@ Personal information we collect
 GM offers a variety of products, apps and services. GM may collect Personal Information directly from you or automatically through your interaction with our products or services or we may receive Personal Information from: dealers, licensors, service providers, business partners, advertising platforms or third-party sources. For example, GM collects Personal Information about you when you:
 
 * Interact with us online, including while researching and shopping for products and services, engaging with our call centers, interacting with your GM account, interacting with email or other marketing and promotional activities, and participating in the My GM Rewards loyalty program
-* Buy or lease a GM vehicle from GM dealers
+* Buy or lease a GM vehicle from GM dealers or interact with them online about our or their products and services
 * Have your vehicle serviced by a GM dealer or other business that you may use to maintain or service your GM vehicle
 * Enroll in OnStar and use OnStar services
 * Use other products and services GM develops, including our myChevrolet, myBuick, myGMC or myCadillac vehicle mobile apps (Vehicle Mobile Apps) or our Home Energy Products, such as vehicle-to-home solutions or stationary home energy storage (collectively, Home Energy Products), or connect non-GM products such as your solar panels to our Home Energy Products
@@ -66,15 +66,15 @@ The types of Personal Information that GM collects about you when you interact w
 
 #### Identifiers
 
-Can include name, postal address, email address, screen name, photo, account ID, customer number, or telephone number. In limited circumstances, GM may collect a Social Security Number, for example if you win a sweepstakes or receive compensation that must be reported for government tax purposes.
+Such as your name, postal address, email address, screen name, photo, account ID, customer number, or telephone number. In limited circumstances, GM may collect a Social Security Number, for example if you win a sweepstakes or receive compensation that must be reported for government tax purposes.
 
 #### Digital Activity Information
 
-Can include IP address, browser type, unique device identifier, cookie data, associated identifying and usage information of computers and mobile devices that interact with our products, and information about how you use our products and services, such as infotainment system usage, Wi-Fi data usage, and information about your use of Vehicle Mobile Apps.
+Such as your IP address, browser types and settings, unique device identifier, cookie data, associated identifying and usage information of computers and mobile devices that interact with our products, and information about how you use our products and services, such as infotainment system usage, Wi-Fi data usage, and information about your use of Vehicle Mobile Apps.
 
 #### Vehicle Information
 
-Can include information about your vehicle or information that is obtained from your vehicle that is linked to you or can reasonably be linked to you. For example, we may be able to link information to you from your vehicle, including license plate number and vehicle identification number (VIN), or vehicle status, including mileage, oil/battery status, ignition, window, door/trunk lock status, vehicle diagnostic information, EV charging and discharging and stationary energy storage details.
+Such as information about your vehicle or information that is obtained from your vehicle and lnked to you or reasonably can be linked to you. For example, we may be able to link information to you from your vehicle, including license plate number and vehicle identification number (VIN), or vehicle status, including mileage, oil/battery status, ignition, window, door/trunk lock status, vehicle diagnostic information, EV charging and discharging and stationary energy storage details.
 
 #### Geolocation Information
 
@@ -82,11 +82,11 @@ Information that is your geographic location, including the location of a vehicl
 
 #### Demographic or Protected Classification Information
 
-Can include gender, date of birth, marital status, household composition, or veteran or military status. We may collect demographic or protected classification information when you respond to surveys or market research, interact with our websites and shopping tools, sign up for a GM account, participate in My GM Rewards, or enroll in OnStar.
+Such as gender, date of birth, marital status, household composition, or veteran or military status. We may collect demographic or protected classification information when you respond to surveys or market research, interact with our websites and shopping tools, sign up for a GM account, participate in My GM Rewards, or enroll in OnStar.
 
 #### Commercial Information
 
-Can include (a) information about vehicle purchases or leases, information about financing your vehicle, and information shared with us about your vehicle when it is serviced by a GM dealer or other business that you may use to maintain or service your GM vehicle, such as service history, mileage, and diagnostic information, (b) relationships that you have with third parties in connection with your use of GM products and services, such as GM dealers, energy utilities, and companies offering or operating in-vehicle applications, (c) information about your accounts with us, (d) relationships you have with GM in addition to the purchase and servicing of your vehicle, such as My GM Rewards, a My GM Rewards Card, or OnStar or (e) information about how you use our products and service such as home energy usage and related home charging preferences, or records of your use of public charging.
+Such as (a) information about vehicle purchases or leases, information about financing your vehicle, and information disclosed with us about your vehicle when it is serviced by a GM dealer or other business that you may use to maintain or service your GM vehicle, such as service history, mileage, and diagnostic information, (b) relationships that you have with third parties in connection with your use of GM products and services, such as GM dealers, energy utilities, and companies offering or operating in-vehicle applications, (c) information about your accounts with us, (d) relationships you have with GM in addition to the purchase and servicing of your vehicle, such as My GM Rewards, a My GM Rewards Card, or OnStar or (e) information about how you use our products and service such as home energy usage and related home charging preferences, or records of your use of public charging.
 
 #### Driver Behavior Information
 
@@ -102,9 +102,9 @@ Can include your credit card information. We may collect payment information whe
 
 **Cookies & Tracking Technologies** GM may use tracking technologies, such as cookies and pixel tags, on our websites, applications, email messages and advertisements, sometimes across devices, to gather information about your visit, such as your activity in our Vehicle Mobile Apps, browser type, IP address, pages visited, activities conducted on the page, and the day and time of your visit.
 
-The tracking technologies we place in our emails help measure the effectiveness of our email campaigns by identifying the individuals who open or act upon an email message, when an email message is opened, how many times an email message is forwarded, the type of software, device, operating system and browser used to deliver the email, and any URL accessed through our email message.
+The tracking technologies we place in our websites, applications, email messages, and advertisements help us measure the effectiveness of what we tell you about our products and services and of where we provide this information to you by identifying who interacted with us (such as by clicking on an advertisement, visiting a webpage, or opening, interacting with or forwarding an email message), when and where this activity occurred, information about the your device and browser (such as its name, version, operating system, and settings), your network information, and the URL referring you to our websites or applications.
 
-We use and disclose the information collected by these tracking technologies, in some cases together with other information that we collect online and offline about you, for the purposes described in this Privacy Statement, including to help us reach you on third-party advertising networks. The third-party advertising networks and other businesses who operate some of these tracking technologies may also compile information about you that is used to personalize ads delivered to you on third-party websites.
+We use and disclose the information collected by these tracking technologies, in some cases together with other information that we collect online and offline about you, for the purposes described in this Privacy Statement, including to help us identify who interacts with our websites, applications, email messages, and advertisements and to reach you on third-party advertising networks. The third-party advertising networks and other businesses who operate some of these tracking technologies may also compile information about you that is used to personalize ads delivered to you on third-party websites.
 
 **Event Data Recorder (EDR) information**  
 Vehicles are required to include EDR systems that capture details in the event of an accident. GM does not collect Personal Information from your vehicle’s EDR system without your consent. For additional information about EDR data, please see your owner’s manual.
@@ -130,6 +130,7 @@ The Personal Information GM collects may be used for the following purposes:
 * Marketing and analytics purposes
 * Maintain customer relationships and communicate with you
 * Customize and improve communication content and your experience with GM
+* Identifying visitors to our websites
 * Provide you with marketing offers that may interest you, including offers relevant to location of your vehicle or device
 * Provide more useful and relevant advertising to you on our and non-GM websites about the products and services we offer
 * Measure site activity, provide a better user experience, and tailor our marketing communications
@@ -221,10 +222,11 @@ We may disclose Personal Information within GM, including to GM affiliates. We a
 
 #### Disclosures that may qualify as “sales”
 
-We may disclose the Personal Information listed below to the following categories of third parties which may qualify as “sales” under some state laws:
+Some of the disclosures of the Personal Information listed above may qualify as “sales” under some state laws.  Those categories may include:
 
-* Identifiers and Digital Activity Information may be disclosed to companies with which GM enters into business or marketing arrangements, such as third-party advertising networks
-* Identifiers and Digital Activity Information may be disclosed to companies with which GM enters into business or marketing arrangements, such as information regarding usage of the infotainment system to SiriusXM
+* Identifiers and Digital Activity Information may be disclosed to companies with which GM enters into business or marketing arrangements, such as third-party advertising networks, GM dealers, and financial institutions that GM works with to offer co-branded credit cards.
+* Commercial information may be disclosed to financial institutions to which GM licenses personal information to offer co-branded credit cards.
+* Identifiers and Digital Activity Information may be disclosed to companies with which GM enters into business or marketing arrangements, such as information regarding usage of the infotainment system to SiriusXM.
 
 #### Connected vehicle Personal Information disclosures
 
@@ -232,9 +234,9 @@ When you enroll in OnStar, GM may disclose Driver Behavior Information, precise 
 
 #### Driver behavior information
 
-We may disclose Driver Behavior Information collected from connected vehicles to our affiliates and categories of third parties for the following limited purposes:
+We may disclose Driver Behavior Information collected from connected vehicles to our affiliates and the following categories of third parties for the following limited purposes:
 
-* Where you have chosen to receive a product or service from a third party or affiliate or have authorized them to request data from GM
+* Where you have chosen to receive a product or service from a third-party or affiliate or have authorized them to request data from GM
 * Where you have given your affirmative consent to disclose Driver Behavior Information with General Motors Insurance for usage-based insurance offers or to help determine your rate for an insurance quote or policy
 * Service providers who work on our behalf and who do not have an independent right to use the Driver Behavior Information, such as companies that help us develop our products and services or perform data analytics
 * Fleet owners, dealers, or rental car companies, for service or maintenance of their vehicles that you may use
@@ -247,7 +249,7 @@ We may disclose Driver Behavior Information collected from connected vehicles to
 
 We may disclose precise Geolocation Information collected from connected vehicles to our affiliates and the following categories of third parties for the following limited purposes:
 
-* Where you have chosen to receive a product or service from a third party or affiliate or have authorized them to request data from GM
+* Where you have chosen to receive a product or service from a third-party or affiliate or have authorized them to request data from GM
 * Service providers who work on our behalf and who do not have an independent right to use the precise Geolocation Information, such as companies that help us develop our products and services or companies that help GM analyze data
 * Fleet owners, dealers, or rental car companies, for service or maintenance of their vehicles that you may use
 * Emergency service and roadside assistance providers to deliver services and to protect life or physical safety (for example, to help you in an emergency)
@@ -277,17 +279,17 @@ GM uses personal information to market and communicate with you. You can adjust 
 
 #### Marketing and communications preferences
 
-Communications with you may be via mail, telephone, e-mail, text message, and other electronic messages, through the in-vehicle infotainment or OnStar system or via our websites and applications. Texting with GM is subject to the GM Consolidated Texting Policy (Texting Policy), available at [gm.com/texting-policy](https://www.gm.com/texting-policy). To opt out of receiving text messages from GM, you should follow the opt-out instructions in that specific text message program or visit our Texting Policy for more information. If you have opted in to any of our text message programs and you later decide to change your phone number or cancel your phone plan you should immediately optout of any text message programs and re-opt in with your new phone number if you wish to continue to receive text messages from GM. This will help us ensure we continue to honor your preferences and text the correct phone number.
+Communications with you may be via mail, telephone, e-mail, text message, and other electronic messages, through the in-vehicle infotainment or OnStar system or via our websites and applications. Texting with GM is subject to the GM Consolidated Texting Policy (Texting Policy), available at [gm.com/texting-policy](https://www.gm.com/texting-policy). To opt-out of receiving text messages from GM, you should follow the opt-out instructions in that specific text message program or visit our Texting Policy for more information. Reply STOP to opt-out of any text message program or HELP for support information.  Text message program frequency may vary and standard text message and data rates may apply. If you have opted in to any of our text message programs and you later decide to change your phone number or cancel your phone plan you should immediately opt-out of any text message programs and re-opt in with your new phone number if you wish to continue to receive text messages from GM. This will help us ensure we continue to honor your preferences and text the correct phone number. We do not purchase, sell, or rent GM text message program opt-ins or share these opt-ins with third parties for their own use.
 
-If you do not want to receive marketing communications from GM, please visit our Consumer Preference System website at [https://www.gmcontactpreferences.com](https://www.gmcontactpreferences.com/). This will allow you to opt out of communications or to change previously submitted opt-out preferences. You can also call 1-866-MYPRIVACY (1-866-697-7482) to opt out of direct mail communications, as well as telephone and email communications, or to change previously submitted opt-out preferences.
+If you do not want to receive marketing communications from GM, please visit our Consumer Preference System website at [https://www.gmcontactpreferences.com](https://www.gmcontactpreferences.com/). This will allow you to opt-out of communications or to change previously submitted opt-out preferences. You can also call 1-866-MYPRIVACY (1-866-697-7482) to opt-out of direct mail communications, as well as telephone and email communications, or to change previously submitted opt-out preferences.
 
-When you opt out of receiving marketing communications from GM, Personal Information about you may still be used for the other transactional and service-related purposes described in this Privacy Statement (such as vehicle support and service).
+When you opt-out of receiving marketing communications from GM, Personal Information about you may still be used for the other transactional and service-related purposes described in this Privacy Statement (such as vehicle support and service).
 
 To unsubscribe from a particular email newsletter or other communication (such as My GMLINK Service Reminders), you should follow the instructions in the email or on a related website.
 
 #### Targeted advertising
 
-Our ad networks may offer ways to adjust your preferences for online behavioral advertising, including the Digital Advertising Alliance's Self-Regulatory Principles for Online Behavioral Advertising ([www.AboutAds.info](https://www.aboutads.info/)). If you do not wish to receive personalized advertising or content from us while visiting non-GM websites, you may click on the AdChoices icon or link located at the bottom of our websites, where available, to learn more about the companies GM uses for personalized advertising or by visiting the Digital Advertising Alliance’s Opt-Out page for instructions on how to opt out. Opting out of personalized advertising will not opt you out of all GM advertising, but rather only those GM advertisements that are personalized to your interests by the companies GM uses to display advertising on non-GM sites. After opting out of personalized advertising, you may still continue to see GM advertisements on non-GM websites based upon your interactions with the non-GM websites on which our advertisements appear.
+Our ad networks may offer ways to adjust your preferences for online behavioral advertising, including the Digital Advertising Alliance's Self-Regulatory Principles for Online Behavioral Advertising ([www.AboutAds.info](https://www.aboutads.info/)). If you do not wish to receive personalized advertising or content from us while visiting non-GM websites, you may click on the AdChoices icon or link located at the bottom of our websites, where available, to learn more about the companies GM uses for personalized advertising or by visiting the Digital Advertising Alliance’s Opt-Out page for instructions on how to opt-out. Opting out of personalized advertising will not opt you out of all GM advertising, but rather only those GM advertisements that are personalized to your interests by the companies GM uses to display advertising on non-GM sites. After opting out of personalized advertising, you may still continue to see GM advertisements on non-GM websites based upon your interactions with the non-GM websites on which our advertisements appear.
 
 #### Access and update your account and contact information
 
@@ -321,19 +323,25 @@ We do not accept consumer privacy requests made by email.
 
 #### Privacy rights
 
-The privacy rights available to you are based on the state in which you reside. These rights may include:
+GM offers the following privacy rights to all consumers covered by this Privacy Statement: 
 
-* Access my Personal Information
-* Obtain a copy of my Personal Information
+* Access and obtain a copy of my Personal Information
 * Correct my Personal Information
 * Delete My Personal Information
-* Opt out of processing my Personal Information for targeted advertising (in California, this is called “Do Not Share My Personal Information”)
-* Opt out of selling my Personal Information 
-* Opt out of certain types of automated processing
+
+Depending on where you reside, you may also be able to request additional privacy rights that may include:
+
+* Opt-out of processing my Personal Information for targeted advertising (in California, this is called “Do Not Share My Personal Information”)
+* Opt-out of selling my Personal Information 
+* Opt-out of certain types of automated processing
+* Categories of Third Parties Receiving Personal Information
+* List of Third Parties Receiving Personal Information
 
 #### Processing expectations
 
 We do not discriminate against consumers who exercise these rights. We take reasonable steps to respond to all requests and will work to process your request in accordance with the laws that apply where you reside. Our processing time may vary, and in some cases, we may require up to 45 days to process your request. We may retain the Personal Information you submit with your request for as long as required or permitted by applicable law.
+
+For consumers who submit a request to “Access my Personal Information,” we will also notify you of vehicles that we associate with you, for instance because you are the vehicle owner or the account holder for vehicle services, and the categories of data that we collected about these vehicles.  These categories of vehicle data may include Driving Behavior Information, Geolocation Information, and Vehicle Information.  If we notify you that GM has collected categories of vehicle data for a vehicle that you own and operate, you may submit a request for additional access to the vehicle data that relates to your vehicle use.  To submit a request for this vehicle data, owner operators should reply by email to GM’s response to your “Access my Personal Information” request and follow instructions provided by GM to confirm the details of your vehicle ownership and use. 
 
 #### Authorizing an agent
 
@@ -345,7 +353,7 @@ Further information about how to submit this request and the documentation we re
 
 For your protection, we take reasonable steps to verify all requests before they are processed. This may include, for example, a request from us for you to confirm your identity, to validate documents you submit to us, to verify your authority to make the request, or for other purposes. In all cases, we reserve the right to deny your request in accordance with applicable law if we cannot verify you or your authority to make the request.   
 
-If we decline to take action regarding your request, you may have the right to appeal. Please contact us at [gm.datacompliance@gm.com](mailto:gm.datacompliance@gm.com) if you would like to submit such an appeal.
+If we decline to take action regarding your request, we will notify you.  You may have the right to appeal. To submit an appeal request, please contact us at [gm.datacompliance@gm.com](mailto:gm.datacompliance@gm.com).
 
 #### Global Privacy Control
 
@@ -354,7 +362,7 @@ Our websites respond to the Global Privacy Control (GPC) signal when we detect t
 How we safeguard Personal Information
 -------------------------------------
 
-We maintain reasonable technical, administrative, and physical security and confidentiality measures designed to help protect Personal Information from unauthorized access or use. We also require (other than in certain emergency situations) third party service providers acting on our behalf or with whom we disclose Personal Information to provide similar security and confidentiality measures. Learn more about cybersecurity at GM by visiting [https://gm.com/cybersecurity](https://gm.com/cybersecurity).
+We maintain reasonable technical, administrative, and physical security and confidentiality measures designed to help protect Personal Information from unauthorized access or use. We also require (other than in certain emergency situations) third-party service providers acting on our behalf or with whom we disclose Personal Information to provide similar security and confidentiality measures. Learn more about cybersecurity at GM by visiting [https://gm.com/cybersecurity](https://gm.com/cybersecurity).
 
 How long we keep Personal Information
 -------------------------------------
@@ -375,7 +383,7 @@ We may store Personal Information in the United States, the European Economic Ar
 
 Individuals that use products or services offered by Non-U.S. Companies may wish to raise any privacy questions with such company directly, including filing any requests to access customer data or exercise other privacy rights. Each Non-U.S. Company has a separate privacy statement that you can find by visiting its website. Individuals may also raise questions with GM U.S. using the contact details below. 
 
-In addition, anonymized and aggregated data from Non-U.S. Companies are shared with GM U.S. to evaluate or research the safety, quality, usage, and functionality of vehicles and services; to provide Non-U.S. Company customers with vehicle support and services; and to ensure accurate customer records and maintain customer relationships. Personal Information is also shared with GM U.S. in order to contact Non-U.S. Company customers about their vehicle or the services, or for marketing purposes, but only if the individual has opted in to receive marketing communications.
+In addition, anonymized and aggregated data from Non-U.S. Companies are disclosed with GM U.S. to evaluate or research the safety, quality, usage, and functionality of vehicles and services; to provide Non-U.S. Company customers with vehicle support and services; and to ensure accurate customer records and maintain customer relationships. Personal Information is also disclosed with GM U.S. in order to contact Non-U.S. Company customers about their vehicle or the services, or for marketing purposes, but only if the individual has opted in to receive marketing communications.
 
 How to contact us
 -----------------
