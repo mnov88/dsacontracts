@@ -1,7 +1,7 @@
 **TERMS OF USE**
 ================
 
-**Last Updated: 03 June 2024**
+**Last Updated: 6 May 2025**
 
 These Terms constitute a legally binding agreement between you (“**you**” or “**your**”) and Binance (“**Binance**”, “**we**”, “**our**” or “**us**”). The Terms govern your use of the Binance Services made available to you on or through the Platform or otherwise. Binance Services may be provided by Binance or, if specified in these Terms, any Product Terms or any additional terms, by any Binance Affiliate.
 
@@ -13,7 +13,7 @@ If you do not understand and accept these Terms in their entirety, you should no
 
 **As with any asset, the value of Digital Assets can fluctuate significantly and there is a material risk of economic loss when buying, selling, holding or investing in Digital Assets. You should therefore consider whether trading or holding Digital Assets is suitable for you in light of your financial circumstances.**
 
-**Further information on the risks associated with using the Binance Services is set out in our** [](https://www.binance.com/en/risk-warning)[**Risk Warning**](https://www.binance.com/en/risk-warning)**, which may be updated from time to time. You should read the Risk Warning carefully, however it does not explain all of the risks that may arise, or how such risks relate to your personal circumstances.**
+**Further information on the risks associated with using the Binance Services is set out in our** [**Risk Warning**](https://www.binance.com/en/risk-warning)**, which may be updated from time to time. You should read the Risk Warning carefully, however it does not explain all of the risks that may arise, or how such risks relate to your personal circumstances.**
 
 **It is important that you fully understand the risks involved before making a decision to use the Binance Services.**
 
@@ -23,7 +23,7 @@ It is your responsibility to determine whether any investment, investment strate
 
 **INFORMATION ABOUT OUR AGREEMENT WITH YOU**
 
-**1.** **Introduction**
+**1\. Introduction**
 
 1.1. **About us**. The Binance group is an ecosystem centred around an online exchange for Digital Assets trading. The Binance group provides users with a trading platform to buy and sell Digital Assets, an integrated custody solution allowing users to store their Digital Assets and other Digital Asset-related services.
 
@@ -45,7 +45,7 @@ d. Product Terms, which set out additional terms and conditions that will apply 
 
 You acknowledge that you will be bound by, and agree that you will comply with, any relevant additional terms and conditions that apply to your use of the Binance Services.
 
-**2.** **Eligibility**
+**2\. Eligibility**
 
 2.1. **Eligibility criteria**. To be eligible to register for a Binance Account and use the Binance Services, you must:
 
@@ -61,7 +61,7 @@ e. not be a Restricted Person; 
 
 f. not currently have an existing Binance Account; and
 
-g. not be located, incorporated, otherwise established in, or resident of, or have business operations in:
+g. not be located, incorporated, otherwise established in, resident of, or (to the extent applicable) a citizen of or operating in:
 
 i. a jurisdiction where it would be illegal under Applicable Law for you to access or use the Binance Services, or cause us or any third party to contravene any Applicable Law; or
 
@@ -77,19 +77,19 @@ c. there is any other valid reason which means there is no time to give you noti
 
 Where we are unable to give you advance notice, we will let you know of the change as soon as possible after it is made.
 
-**3.** **How we contact each other**
+**3\. How we contact each other**
 
 3.1. **How you can contact us**. For more information on Binance, you may refer to the information found on our Website. If you have questions, feedback or complaints you can contact us via our Customer Support team at [https://www.binance.com/en/chat](https://www.binance.com/en/chat). These Terms may specify contact details for particular notices. This address is not monitored for those notices.
 
 3.2. **How we will contact you**. We will contact you using the details you provide to us. This may include contacting you by email, SMS or telephone. It is important that you ensure that your contact details are correct and up to date. If your contact details change, you must let us know immediately. If you do not, we will not be responsible if you do not receive information, notices or other important information from us. 
 
-**4.** **Binance Services**
+**4\. Binance Services**
 
 4.1. **Specific product terms**. Once you have opened a Binance Account, you will be able to use the Binance Services in accordance with these Terms and the Product Terms that govern your use of each specific Binance Service.
 
 4.2. **Intra-group services**. You acknowledge and agree that some of the Binance Services may be provided by Binance Affiliates. 
 
-**5.** **Chat Service**
+**5\. Chat Service**
 
 5.1. **Availability of Chat Service**. We may make our interactive online chat service available to you (“**Chat Service**”) at any time in connection with your use of any of the Binance Services. By using the Chat Service, you may interact with a bot, chatbot, or other non-human. We will disclose the use of a chatbot, or other non-human, to the extent required by Applicable Law. When engaging with us through use of the Chat Service, you authorise us to monitor and save your chats.
 
@@ -99,7 +99,7 @@ Where we are unable to give you advance notice, we will let you know of the chan
 
 5.4. **Prohibited actions**. You must not use the Chat Service or any User Chat to send any abusive, defamatory, dishonest, or obscene message or any messages intended to manipulate a market or to spread false or misleading information or messages that are otherwise in contravention of Applicable Laws, and doing so may result in termination of the Chat Service session and may lead to restrictions on the availability of Binance Services to you.
 
-**6.** **Fees and calculations**
+**6\. Fees and calculations**
 
 6.1. **Payment of fees**. You agree to pay all applicable fees in connection with your use of the Binance Services as set out on the [Fee Structure](https://www.binance.com/en/fee/schedule) page on our Website, or otherwise communicated to you in any relevant Product Terms.
 
@@ -107,11 +107,11 @@ You authorise us to deduct all applicable fees, commissions, interest, charges a
 
 6.2. **Amending our fees**. We may adjust our fees from time to time in accordance with clause ‎18.3 of these Terms.
 
-6.3. **Calculations: Any** calculations made by Binance in connection with the Binance Services are final and binding on you in the absence of Manifest Error. Calculations will be made in accordance with the stated methodology for the relevant Binance Service in our  good faith discretion. 
+6.3. **Calculations:** Any calculations made by Binance in connection with the Binance Services are final and binding on you in the absence of Manifest Error. Calculations will be made in accordance with the stated methodology for the relevant Binance Service, in our good faith discretion. 
 
 **INFORMATION ABOUT YOUR BINANCE ACCOUNT**
 
-**7.** **Creating a Binance Account**
+**7\. Creating a Binance Account**
 
 7.1. **Account opening**. You must create and maintain a Binance Account in order to access the Binance Services and the Platform. This may be a Binance Account for an individual user, or a Corporate Binance Account where the user is a corporation, entity or other organisation.
 
@@ -125,7 +125,7 @@ b. where you are a corporate user, your Permitted Users will use the Corporate B
 
 You are fully responsible for all activity that occurs under your Binance Account.
 
-7.3. **Identity verification**. You will need to comply with our identity verification procedures before you are permitted to open a Binance Account and access and use the Binance Services, whether independently or through a third-party service, by providing us with certain information about yourself and, where relevant, all of your Permitted Users. All information that you provide must be complete, accurate and truthful. You must update this information whenever it changes. 
+7.3. **Identity verification**. You will need to comply with our identity verification procedures before you are permitted to open a Binance Account and access and use the Binance Services, whether independently or through a third-party service, by providing us with certain information about yourself and, where relevant, all of your Permitted Users. All information that you provide must be complete, accurate and truthful. You must update this information whenever it changes. In the event you notify us that you have changed your country of residence and/or changed/acquired another nationality and provide sufficient documentation to reflect this, you agree to be bound by the Local Terms applicable to you. 
 
 You authorise us to make inquiries, whether directly or through third parties, that we consider necessary to verify your identity, and that of any Permitted Users, or protect you and/or us against fraud, money laundering, terrorist financing or other financial crime, and to take any action we deem necessary based on the results of such inquiries.
 
@@ -139,7 +139,7 @@ You can review our Privacy Notice to have more information about how we process 
 
 7.6. **Sub-Accounts**. At our discretion, you may create and access a Binance Sub-Account. Each natural person associated with a Binance Sub-Account is subject to the identity verification requirements set out in this clause ‎7. Only one natural person or corporate entity may be associated with a particular Binance Sub-Account. 
 
-**8.** **Information requests**
+**8\. Information requests**
 
 8.1. **When we may request information**. We may require information from you at any time for the purposes of complying with any Applicable Law, identity verification requirements, or in connection with the detection of money laundering, terrorist financing, fraud, or any other financial crime, or for any other valid reason. You agree to provide us with any such information we request and permit us to keep a record of the information for the lifetime of your Binance Account as long as it is required to fulfil their intended purposes, or such other period as prescribed by Applicable Law. 
 
@@ -147,7 +147,7 @@ You can review our Privacy Notice to have more information about how we process 
 
 8.3. **If you fail to provide any requested information**. You must comply with any information request we send to you. If you decline to provide the requested information, or otherwise do not comply in a timely manner, we reserve the right to suspend or terminate your access to your Binance Account, or to all or part of the Binance Services immediately, without notice.
 
-**9.** **Accessing your Binance Account**
+**9\. Accessing your Binance Account**
 
 9.1. **Access**. To access your Binance Account you or, where relevant, your Permitted Users, must have the necessary equipment (such as a computer or smartphone) and access to the internet. Your Binance Account can be accessed directly using the Platform or by such other mode of access (including APIs) as we may prescribe. You are only permitted to access your Binance Account by using the Access IDs we provide to you or your Permitted Users for such purposes. We may require multi-factor authentication to keep your Binance Account safe and secure.
 
@@ -155,7 +155,7 @@ The use of the Platform and other access methods may be subject to such addition
 
 9.2. **Restricting access to third parties**. You must ensure that any Binance Account(s) registered under your name will not be used by any person other than yourself or, with respect to Corporate Binance Accounts, your Permitted Users, other than in accordance with these Terms.
 
-**10.** **Account information and Transaction records**
+**10\. Account information and Transaction records**
 
 10.1. **Your Account History**. You will be able to access your Account History on the Platform. You must review your Account History carefully and let us know if you see any entries or Transactions that you do not recognise or you think are incorrect within fourteen (14) calendar days of the date that your Account History is provided or made available to you. 
 
@@ -165,7 +165,7 @@ You acknowledge and agree that where you execute any Transaction with Improper I
 
 a. cancel/void such Transaction and treat such Transaction as if they had never been entered into; or
 
-b. amend the price(s) of such Transaction (upon notice from Binance to you of the amended price(s)) to reflect the prevailing market price(s) as at the relevant time, as determined by Binance by reference to an available source for fair market pricing; 
+b. amend the price(s) of such Transaction (upon notice from Binance to you of the amended price(s)) to reflect the prevailing market price(s) as at the relevant time, as determined by Binance by reference to an available source for fair market pricing;
 
 If Binance cancels a Transaction pursuant to the rights referred herein, Binance will reverse any transfers of Digital Assets that have been made to and/or from your Binance Account in connection with such Transaction as if that Transaction had never taken place.
 
@@ -177,7 +177,7 @@ You acknowledge and agree that you shall be solely responsible for your own tran
 
 **USING YOUR ACCOUNT**
 
-**11.** **Instructions**
+**11\. Instructions**
 
 11.1. **Giving Instructions**. You must ensure that any Instruction submitted is complete and accurate. We are not required to verify the accuracy, authenticity or validity of any Instruction and will not monitor or reject Instructions on the basis that they are, or appear to be, duplicates. However, if we are in doubt as to the accuracy, authenticity or validity of an Instruction, we may refuse to act upon or defer acting upon any Instruction, or seek further information with respect to the Instruction.
 
@@ -189,7 +189,7 @@ Instructions are irrevocable and therefore once an Instruction has been submitte
 
 11.4. **Withdrawals**. Subject to these Terms and any applicable Product Terms, and provided that you have sufficient balance on your Binance Account and the relevant Digital Assets are not on hold in your Binance Account in connection with any Binance Service, you may give Instructions to Binance to transfer Digital Assets to an external wallet address by submitting a withdrawal request on the Platform. Upon receipt of the withdrawal request, Binance will: (i) deduct your Binance Account balance; and (ii) initiate an on-chain transfer to an external wallet designated by you. Binance may not process a withdrawal request if, in our reasonable opinion, we consider that Applicable Law prevents the execution of the relevant withdrawal. Binance may also suspend withdrawals at such time deemed appropriate by Binance to resolve any incidents on the Platform. Once such incidents have been resolved, Binance will resume withdrawals.
 
-**12.** **Transactions**
+**12\. Transactions**
 
 12.1. **Entering into Transactions**. You may enter into Transactions directly with us, or directly with other users, which may or may not be facilitated by us. 
 
@@ -199,7 +199,7 @@ We do not represent or warrant that any Transaction will be completed successful
 
 12.3. **Retention of Transaction information**. To facilitate compliance with global industry standards for data retention, you agree to permit us (but agree to not require us) to keep a record of all Transaction information for the lifetime of your Binance Account as long as it is required to fulfil their intended purposes, or such other period as prescribed by Applicable Law. Please review our [Privacy Notice](https://www.binance.com/en/privacy) for more information on how we collect and use data relating to the use and performance of our Sites and the Binance Services.
 
-**13.** **Material interests and conflicts**
+**13\. Material interests and conflicts**
 
 13.1. **Binance group**. You understand that Binance is a member of a group of companies which is involved in activities connected with Digital Assets.
 
@@ -209,7 +209,7 @@ We do not represent or warrant that any Transaction will be completed successful
 
 13.4. **Conflicts of interest**. We have established and maintain effective organisational and administrative arrangements with a view to taking all appropriate steps to identify and manage conflicts of interest between us and our users and relevant third parties, so as to prevent conflicts of interest from adversely affecting the interests of our users. In cases where such organisational and administrative arrangements are not sufficient to ensure that the risks of damage to your interests will be prevented, we will inform you of the nature and/or sources of the relevant conflicts of interest and the steps taken to mitigate those risks in order to allow you to make an informed decision as to whether to continue to transact with us. We reserve the right at all times to decline to act for you where we are not able to manage a conflict of interest in any other way. 
 
-**14.** **Transaction limits** 
+**14\. Transaction limits** 
 
 14.1. **Your Transaction limits**. Your Binance Account may be subject to a limit on:
 
@@ -221,7 +221,7 @@ in each case in a given period (e.g. daily). Any applicable limits are shown in 
 
 14.2. **Changes to your Transaction limits**. We reserve the right to change any Transaction limit that applies to your Binance Account at any time at our absolute discretion. It may also be possible for you to request a change in your limits. Any change will be made in our absolute discretion and will be subject to any further conditions that we deem necessary. 
 
-**15.** **Supported Digital Assets**
+**15\. Supported Digital Assets**
 
 15.1. **Supported Digital Assets**. The Binance Services are only available in connection with Supported Digital Assets, which may change from time to time. A list of the Supported Digital Assets is published on our Website. We may remove or suspend one or more Digital Assets from the list of Supported Digital Assets and we will use reasonable commercial efforts to notify you in advance, meaning that you will no longer be able to access such Digital Assets as part of the Binance Services and will only be permitted to withdraw the Digital Assets from your Binance Account. If Digital Assets that are no longer Supported Digital Assets remain in your Binance Account beyond a specified period notified to you, Binance may in its reasonable discretion convert such Digital Assets into a different type of Digital Asset that is a stablecoin. Binance shall notify you in advance of any conversion and you may withdraw such Digital Assets within a reasonable period as specified by Binance to you, prior to their conversion into stablecoins. 
 
@@ -231,11 +231,13 @@ We assume no liability in connection with any attempt to use your Binance Accoun
 
 You acknowledge that we have no control over, nor do we have the ability to influence, the creation or implementation of a Fork. We can provide no assurances about the security, functionality or supply of any Digital Asset, including both the new Dominant Digital Asset or other Digital Assets subject to the relevant Fork. You may not be able to trade the Forked Digital Assets on the Platform and you may lose any value associated with the relevant Digital Assets.
 
-15.3. Forks and Airdrops.  Binance makes no promises, guarantees or warranties on the outcome of or support for potential or proposed Forks, Forked Digital Assets or Airdrops. Binance may determine in its sole discretion whether to claim, list or distribute any Airdrop, Forked Digital Asset or any other Digital Asset, as well as the terms and conditions (including eligibility criteria) that will apply to any claim, listing or distribution of any Airdrop or Forked Digital Asset. If you wish to participate in a Fork or Airdrop, please withdraw the affected Digital Asset to your own private wallet well ahead of the potential or proposed Fork or Airdrop.
+15.3. **Forks and Airdrops.** Binance makes no promises, guarantees or warranties on the outcome of or support for potential or proposed Forks, Forked Digital Assets or Airdrops. Binance may determine in its sole discretion whether to claim, list or distribute any Airdrop, Forked Digital Asset or any other Digital Asset, as well as the terms and conditions (including eligibility criteria) that will apply to any claim, listing or distribution of any Airdrop or Forked Digital Asset. If you wish to participate in a Fork or Airdrop, please withdraw the affected Digital Asset to your own private wallet well ahead of the potential or proposed Fork or Airdrop.
 
 15.4. **Backed Digital Assets**. We may from time to time support Digital Assets that purport to be backed by or otherwise tied or pegged in value to another asset, including without limitation Digital Assets, Fiat Currency or commodities such as silver or gold (“**Backed Digital Assets**”). You acknowledge and agree that (a) you have read, understood and accepted all of the terms and conditions and risks associated with each particular Backed Digital Asset before entering into any Transaction relating to that Backed Digital Asset and (b) Binance does not and will not in any circumstances have any no obligation whatsoever to purchase, repurchase or effect or facilitate the redemption of your Backed Digital Assets. We reserve the right to change, suspend, or discontinue any service in relation to any Backed Digital Asset at any time in our sole discretion. We make no representation as to whether any particular Backed Digital Asset will hold its value as against any asset, nor as to the amount or quality of reserves or collateral held by each issuer or any third party in relation to any Backed Digital Asset.
 
-**16.** **Account security**
+15.5. **Governance and Voting.** For certain Supported Digital Assets, the underlying protocols offer its holders the ability to vote on various matters including but not limited to issues related to governance and the operation of the protocol (“**Voting Rights”**). When such Supported Digital Assets are stored in your Binance Account, Binance retains the sole and absolute discretion to exercise any Voting Rights in connection with your Supported Digital Assets. If you wish to exercise any Voting Rights, you must withdraw your Supported Digital Assets from your Binance Account to your own private wallet before the occurrence of the related voting event. 
+
+**16\. Account security**
 
 16.1. **Your responsibility**. You are responsible for taking appropriate action to protect your hardware and data from viruses and malicious software, and any inappropriate material. Except as provided by Applicable Law, you are responsible for backing up and maintaining duplicate copies of any information you store or transfer through the Binance Services. We are not responsible for any claim or losses resulting from your failure to comply with this clause.
 
@@ -265,36 +267,34 @@ b. your Binance Account is immediately locked via the disable account function o
 
 c. you take any other steps that we may reasonably require to reduce, manage or report any Security Breach. 
 
-We reserve the right to request, and you agree to promptly provide, any and all information and documents we deem relevant or necessary in connection with an actual or suspected Security Breach.  You further acknowledge and agree that we may provide such information to any third party that we deem necessary in order to investiage or resolve any Security Breach. 
+We reserve the right to request, and you agree to promptly provide, any and all information and documents we deem relevant or necessary in connection with an actual or suspected Security Breach. You further acknowledge and agree that we may provide such information to any third party that we deem necessary in order to investigate or resolve any Security Breach. 
 
 **OTHER IMPORTANT INFORMATION**
 
-**17.** **Privacy**
+**17\. Privacy**
 
 17.1. **The Privacy Notice**. Our collection and use of personal data in connection with these Terms, the Binance Services, the Platform and any Site is as provided in our [Privacy Notice](https://www.binance.com/en/privacy) (as updated from time to time). You acknowledge that we may process personal data in relation to you, that you have provided to us, or we have collected from you in connection with these Terms and in accordance with Privacy Notice. Your personal data will be processed in accordance with the Privacy Notice, which shall form part of these Terms. 
 
-You represent and warrant that: 
-
-  
+You represent and warrant that:   
 a. you acknowledge that you have read and understood our [Privacy Notice](https://www.binance.com/en/privacy). 
 
-b. our business changes regularly and our [Privacy Notice](https://www.binance.com/en/privacy) will change also. Therefore, if from time to time we provide you with a replacement version of the [Privacy Notice](https://www.binance.com/en/privacy), you will promptly read the [Privacy Notice](https://www.binance.com/en/privacy).   
+b. our business changes regularly and our [Privacy Notice](https://www.binance.com/en/privacy) will change also. Therefore, if from time to time we provide you with a replacement version of the [Privacy Notice](https://www.binance.com/en/privacy), you will promptly read the [Privacy Notice](https://www.binance.com/en/privacy). 
 
-**18.** **Changes to the Terms, etc.**
+**18\. Changes to the Terms, etc.**
 
-18.1. **How and when we can make changes**. We can make changes to these Terms and any terms and conditions incorporated by reference (including any Product Terms) at any time and your continued use of the Binance Services constitutes your consent to such changes. Changes to these Terms will be published on our website and may also be notified to users separately by email, through the app or by such other means as Binance determines in its discretion.  
+18.1. **How and when we can make changes**. We can make changes to these Terms and any terms and conditions incorporated by reference (including any Product Terms) at any time and your continued use of the Binance Services constitutes your consent to such changes. Changes to these Terms will be published on our website and may also be notified to users separately by email, through the app or by such other means as Binance determines in its discretion.
 
-Generally, Binance will try to notify users prior to changes to these Terms taking effect.  However, we may occasionally need to make changes that are effective immediately, in which case users will be notified as soon as possible after the changes take effect. The circumstances in which changes to these Terms may take effect immediately may include, for example and without limitation, where:
+Generally, Binance will try to notify users prior to changes to these Terms taking effect. However, we may occasionally need to make changes that are effective immediately, in which case users will be notified as soon as possible after the changes take effect. The circumstances in which changes to these Terms may take effect immediately may include, for example and without limitation, where:
 
 a. the change is to address legal and/or regulatory requirements;
 
-b. the changes are to make these Terms clearer; and/or
+b. the changes are to make these Terms clearer.
 
 18.2. **When changes come into effect**. Save where changes come into effect immediately, any update to the Terms will come into effect after the changes have been notified to users. If you do not wish to accept the changes, you are free to close your Binance Account in accordance with clause ‎19.1 of these Terms. Your continued access to or use of any Binance Services will be deemed acceptance of the updated Terms.
 
 18.3. **Changes to fees**. We may also make changes to the fees set out in the [Fee Structure](https://www.binance.com/en/fee/schedule) page on our Website, which includes introducing new fees and/or charges. If you do not wish to accept the changes, you are free to close your Binance Account in accordance with clause ‎19.1 of these Terms. Your continued access to or use of the Binance Services will be deemed acceptance of the updated Terms.
 
-**19.** **Closing your Binance Account** 
+**19\. Closing your Binance Account** 
 
 19.1. **Your right to close your Binance Account**. You may terminate your Binance Account at any time by following the account termination procedures as prescribed by us from time to time. You will not be charged for terminating your Binance Account, although you will be required to pay any outstanding amounts owed to us. You authorise us to cancel or suspend any pending transactions at the time of cancellation, and to deduct any outstanding amounts that you owe us from your Binance Account.
 
@@ -326,7 +326,7 @@ f. close a dormant account at any time.
 
 You acknowledge that we will be under no obligation to pay any reward, incentive or interest which we might otherwise have agreed to pay, under the applicable Product Terms, to your dormant account in relation to the Digital Assets credited to it.
 
-**20.** **Termination, suspension, holds and restrictions**
+**20\. Termination, suspension, holds and restrictions**
 
 20.1. **Our right**. We may at any time modify or discontinue, temporarily or permanently, any portion or feature of the Binance Services. In particular, we may: (1) refuse to complete or block, cancel, or, where permitted by Applicable Law, reverse any Transaction you have authorised; (2) terminate, suspend, or restrict your access to any or all of the Binance Services; (3) terminate, suspend, close, hold or restrict your access to any or all of your Binance Account(s); (4) refuse to transmit information or Instructions to third parties (including but not limited to third-party wallet operators); and/or (5) take whatever action we consider necessary, in each case with immediate effect and for any reason including, but not limited to where:
 
@@ -376,19 +376,23 @@ j. any email communication to your Email Account is returned as undeliverable;
 
 k. an issue has arisen with the verification of your identity;
 
-l. you have taken any action that may circumvent our controls such as opening multiple Binance Accounts without our written consent or abusing promotions which we may offer from time to time; or
+l. you have taken any action that may circumvent our controls such as opening multiple Binance Accounts without our written consent or abusing promotions which we may offer from time to time; 
 
-m. there is any other valid reason which means we need to do so.
+m. we form the view that you are not trading responsibly or are otherwise unfit to access or use any Binance Services; or
 
-We will take reasonable steps to provide you with appropriate notice. However, there might be times when we are required not to do so by Applicable Law.
+n. there is any other valid reason which means we need to do so.
+
+We will take reasonable steps to provide you with notice where appropriate. However, there might be times when we are required not to do so by Applicable Law.
 
 20.2. **Your acknowledgement**. You acknowledge and agree that:
 
-a. the examples set out in clause ‎20.1 above of when we might take action to terminate, suspend, close or restrict your access to your Binance Account and/or the Binance Services is a non-exhaustive list; and
+a. the examples set out in clause ‎20.1 above of when we might take action to terminate, suspend, close or restrict your access to your Binance Account and/or the Binance Services is a non-exhaustive list; 
 
-b. our decision to take certain actions, including, without limitations, to terminate, suspend, or restrict your access to your Binance Account or the Binance Services, may be based on confidential criteria that are essential to our risk management and security protocols. You agree that we are under no obligation to disclose the details of our risk management and security procedures to you.
+b. our decision to take certain actions, including, without limitations, to terminate, suspend, or restrict your access to your Binance Account or the Binance Services, may be based on confidential criteria that are essential to our risk management and security protocols. You agree that we are under no obligation to disclose the details of our risk management and security procedures to you; and
 
-**20.3.** **What happens when we exercise our right**. Where we terminate, suspend, hold or restrict your access to one or more Binance Services:
+c. it is not considered appropriate nor acceptable if your behaviour is aggressive, abusive, or puts at risk the safety, health or wellbeing of our employees, or if it places unreasonable demands on our employees. Aggressive or abusive behaviour and language (verbal or written) is unreasonable and it may cause our employees and/or other people, including another user, to feel bullied, intimidated, threatened, or abused. All employees at Binance have the authority to manage unreasonable behaviour. In serious cases, or where there is repeat unacceptable behaviour, or a failure to comply with a prior warning or action or restriction, we may exercise our right to terminate, suspend, hold or restrict your access to Binance Services.
+
+**20.3. What happens when we exercise our right**. Where we terminate, suspend, hold or restrict your access to one or more Binance Services:
 
 a. if you have Instructions, trades, positions or Transactions that are open, they may be closed by you, or by us, depending on the circumstances of the termination, suspension, hold, restriction or other action we take;
 
@@ -398,21 +402,21 @@ c. to reactivate suspended and/or restricted Binance Account or Binance Services
 
 d. you are liable for any credited amounts in case of a chargeback, and you authorise and grant us the right to deduct costs and fees directly from any assets in your Binance Account without notice.
 
-**20.4.** **Unlawful possession**. If we are informed and reasonably believe that any Digital Assets or Fiat Currencies held in your Binance Account are stolen or otherwise are not lawfully possessed by you (whether by error or otherwise), we may, but have no obligation to, place a hold on the affected funds and your Binance Account. Where we place a hold on some or all of any Digital Assets or Fiat Currencies held in your Binance Account, or on your entire Binance Account, we may continue such hold until such time as evidence, acceptable to us, proves that you are entitled to possession of the Digital Assets and/or Fiat Currency held in your Binance Account. We will not get involved in any dispute, or the resolution of the dispute, relating to any Digital Assets and/or Fiat Currency held in your Binance Account. 
+**20.4. Unlawful possession**. If we are informed and reasonably believe that any Digital Assets or Fiat Currencies held in your Binance Account are stolen or otherwise are not lawfully possessed by you (whether by error or otherwise), we may, but have no obligation to, place a hold on the affected funds and your Binance Account. Where we place a hold on some or all of any Digital Assets or Fiat Currencies held in your Binance Account, or on your entire Binance Account, we may continue such hold until such time as evidence, acceptable to us, proves that you are entitled to possession of the Digital Assets and/or Fiat Currency held in your Binance Account. We will not get involved in any dispute, or the resolution of the dispute, relating to any Digital Assets and/or Fiat Currency held in your Binance Account. 
 
-**20.5.** **Access to Binance Services in other jurisdictions**. Residents of some countries may only be able to access some, but not all, Binance Services. We may change the Binance Services that are available to you from time to time. If you travel to a location included on our [List of Prohibited Countries](https://www.binance.com/en/legal/list-of-prohibited-countries), Binance Services may not be available and your access to the Binance Services may be blocked. You acknowledge that this may impact your ability to trade on the Platform and/or monitor any existing orders or open positions or otherwise use the Binance Services. You must not attempt in any way to circumvent any such restriction, including by use of any virtual private network to modify your internet protocol address.
+**20.5. Access to Binance Services in other jurisdictions**. Binance does not specifically target users in certain jurisdictions and Binance Services may be wholly or partially restricted in some countries (including but not limited to our [List of Prohibited Countries](https://www.binance.com/en/legal/list-of-prohibited-countries)). Binance reserves the right to change the Binance Services that are available to you from time to time. If you travel to a location included on our [List of Prohibited Countries](https://www.binance.com/en/legal/list-of-prohibited-countries) , Binance Services may not be available and your access to the Binance Services may be blocked. You acknowledge that this may impact your ability to trade on the Platform and/or monitor any existing orders or open positions or otherwise use the Binance Services. You must not attempt in any way to circumvent any such restriction, including by use of any virtual private network to modify your internet protocol address.
 
 **INTELLECTUAL PROPERTY**
 
-**21.** **Background IP**
+**21\. Background IP**
 
 The Binance IP shall remain vested in Binance. 
 
-**22.** **Licence of Binance IP**
+**22\. Licence of Binance IP**
 
 We grant to you a non-exclusive licence for the duration of these Terms, or until we suspend or terminate your access to the Binance Services, whichever is sooner, to use the Binance IP, excluding the Trade Marks, solely as necessary to allow you to receive the Binance Services for non-commercial personal or internal business use, in accordance with these Terms.
 
-**23.** **Licence of User IP**
+**23\. Licence of User IP**
 
 23.1. **Your grant of licence.** You grant to us a perpetual, irrevocable, royalty-free, worldwide and non-exclusive licence to use the User IP to the extent it: 
 
@@ -422,7 +426,7 @@ b. is necessary to allow us to provide you with the Binance Services, from time 
 
 23.2. **Our right to sub-licence.** The licence granted by you under this clause ‎includes our right to sub-licence to a third party to the extent required to enable us and any Binance Affiliates to provide you with the Binance Services, or any part of them.
 
-**24.** **Created IP**
+**24\. Created IP**
 
 24**.**1 **Created IP.** The Created IP shall automatically vest in us from time to time on the date on which it is created.
 
@@ -430,7 +434,7 @@ b. is necessary to allow us to provide you with the Binance Services, from time 
 
 If requested to do so, you shall (and agree to procure that any agents, representatives or contractors shall), without charge to us, sign and/or execute all documents and do all such acts as we may require to perfect the assignments under this clause.
 
-**25.** **General**
+**25\. General**
 
 25.1 **We are not responsible**. You agree and acknowledge that: (1) we are not responsible for any User Material (whether provided by you or by third parties) which may be made available on the Platform or the Sites; and (2) use of any such User Material is at your own risk and that we do not provide any warranties in relation to the same. 
 
@@ -440,7 +444,7 @@ If requested to do so, you shall (and agree to procure that any agents, represen
 
 **YOUR OBLIGATIONS AND LIABILITY**
 
-**26.** **Prohibited use**
+**26\. Prohibited use**
 
 By opening a Binance Account or carrying out any Transaction, and without prejudice to any other restriction or limitation set out in these terms, you agree that you and any Permitted User will not:
 
@@ -450,11 +454,11 @@ b. use Binance Services in a manner that violates our [Prohibited Use Policy](ht
 
 c. use Binance Services for resale or commercial purposes, including transactions on behalf of other persons or entities, unless expressly agreed by us in writing;
 
-d. use the Binance Services for anything which, in Binance’s sole opinion, is conduct designed to control or artificially affect the price of any Digital Asset (market manipulation) including, without limitation,  pump and dump schemes, wash trading, self-trading, front running, quote stuffing, and spoofing or layering) regardless of whether prohibited by Applicable Law;
+d. use the Binance Services for anything which, in Binance’s sole opinion, is conduct designed to control or artificially affect the price of any Digital Asset (market manipulation) including, without limitation, pump and dump schemes, wash trading, self-trading, front running, quote stuffing, and spoofing or layering) regardless of whether prohibited by Applicable Law;
 
 e. engage in fraudulent activities, or cause us to suspect that you or any Permitted User have engaged in fraudulent activities and/or Transactions;
 
-f. use Binance Services to conduct or participate in lotteries; gambling activities; bidding fee auctions; sports forecasting or odds making; fantasy sports leagues with cash prizes; internet gaming; contests; sweepstakes; or games of chance;
+f. use Binance Services to conduct or participate in lotteries; gambling activities; bidding fee auctions; sports forecasting or odds making; fantasy sports leagues with cash prizes; internet gaming; contests; sweepstakes; or games of chance, to the extent prohibited by Applicable Law;
 
 g. (1) receive, or attempt to receive, funds from both us and another user for the same Transaction during the course of a Claim; (2) conduct your business or use the Binance Services in a manner that results in, or may result in, complaints, disputes, claims, reversals, chargebacks, fees, fines, penalties, or other liability to us, other users, third parties, or yourself; and (3) allow your Binance Account to have a negative value or quantity of Digital Assets;
 
@@ -476,9 +480,9 @@ o. create, or purport to create, any security over your Fiat Currency or Digital
 
 p. violate, or attempt to violate, (1) any Applicable Law; or (2) ours or any third party’s copyright, patent, trademark, trade secret, or other intellectual property rights, or rights of publicity or privacy; and/or
 
-q. access, use, or attempted to access or use, Binance Services directly or indirectly with (1) jurisdictions Binance has deemed high risk, including but not limited to, Cuba, Iran, North Korea, Syria, Crimea region or (2) persons Binance has deemed high risk, including but not limited to, individuals or entities named as a restricted person or party on any list maintained by the United States of America., United Kingdom, European Union or United Nations, including the sanctions lists maintained by the U.S. Office of Foreign Assets Control or the Denied Persons List or Entity List maintained by the U.S. Department of Commerce.
+q. access, use, or attempted to access or use, Binance Services directly or indirectly with (1) jurisdictions Binance has deemed high risk, including but not limited to the [List of Prohibited Countries](https://www.binance.com/en/legal/list-of-prohibited-countries) or (2) persons Binance has deemed high risk, including but not limited to, Restricted Persons.
 
-**27.** **Representations and warranties**
+**27\. Representations and warranties**
 
 You hereby represent and warrant to us, at all times, the following:
 
@@ -512,7 +516,7 @@ ii. result in a breach of, or constitute a default under, any instrument, agreem
 
 iii. result in you, or cause us or any third party to, breach any Applicable Law, decree or judgement of any court, or any award of any arbitrator or those of any governmental or Regulatory Authority in any jurisdiction.
 
-**28.** **Technology disclaimers**
+**28\. Technology disclaimers**
 
 28.1. **No representation or warranty**. Binance Services and any information provided on the Sites and the Platform, including Chat Services, are provided on an “as is” and “as available” basis without any representation or warranty, whether express or implied, to the maximum extent permitted by Applicable Law. Specifically, we disclaim any implied warranties of title, merchantability, fitness for a particular purpose and/or non-infringement. We do not make any representations or warranties that access to the Sites, the Platform, any of your Binance Account(s), Binance Services, or any of the materials contained therein, will be continuous, uninterrupted, timely or error-free. This could result in the inability to trade on the Platform for a period of time and may also lead to time delays. 
 
@@ -522,9 +526,9 @@ iii. result in you, or cause us or any third party to, breach any Applicable Law
 
 28.4. **Third-party websites**. Links to third-party websites (including, without limitation, content, materials, and/or information in the third-party websites) may be provided as a convenience but they are not controlled by us. You acknowledge and agree that we are not responsible for any aspect of the content, materials, information or services contained in any third-party websites accessible or linked from the Platform or the Sites.
 
-28.5. **Network Access and Compatibility**: You are responsible for obtaining the data network access necessary to use the Binance Services. You are responsible for acquiring and updating compatible hardware or devices necessary to access and use the Binance Services and Sites and any updates thereto. Binance does not guarantee that the Binance Services, or any portion thereof, will function on any particular hardware or devices.  The Binance Services may be subject to malfunctions and delays inherent in the use of the internet and electronic communications.
+28.5. **Network Access and Compatibility**: You are responsible for obtaining the data network access necessary to use the Binance Services. You are responsible for acquiring and updating compatible hardware or devices necessary to access and use the Binance Services and Sites and any updates thereto. Binance does not guarantee that the Binance Services, or any portion thereof, will function on any particular hardware or devices. The Binance Services may be subject to malfunctions and delays inherent in the use of the internet and electronic communications.
 
-**29.** **Indemnity**
+**29\. Indemnity**
 
 29.1. **Third-party claims**. You hereby undertake and agree to indemnify us and hold us harmless upon demand from and against any claims, suits, actions, demands, disputes, allegations, or investigations brought by any third-party, governmental authority, or industry body, and all claims, liabilities, damages (actual and consequential), losses (including any direct, indirect or consequential losses, loss of profit, loss of reputation), costs, and expenses, including without limitation all interest, penalties and legal and other reasonable attorneys’ fees and other professional costs and expenses (“**Losses**”), arising out of or in any way connected with: 
 
@@ -538,11 +542,11 @@ d. your violation of the rights of any third party. 
 
 29.2. **Release**. You hereby irrevocably and unconditionally agree to release us from any and all claims and demands (and waive any rights you may have against us now or in future in relation to any Losses you may suffer or incur), arising directly or indirectly out of or in connection with any dispute that you have with any other user or other third party in connection with the Binance Services (including any Digital Asset Transactions) or the subject matter of these Terms.
 
-**30.** **Liability**
+**30\. Liability**
 
 **30.1** **Our Liability.** Neither Binance nor any Binance Affiliate will have any responsibility or liability for any loss suffered by you or any third party, except to the extent that such loss arises solely and directly as a result of the gross negligence, willful misconduct, actual fraud or material and continuing breach of obligation under these Terms by Binance. Without prejudice to the foregoing and notwithstanding any other clause in these Terms, in no event will the liability of Binance and all Binance Affiliates in aggregate exceed the amount of fees paid by you to Binance in the 12 month period immediately before the event giving rise to the loss. Such sum shall be paid by us to you in full and final settlement and satisfaction of ours and any Binance Affiliate’s entire liability for any and all losses and claims, howsoever arising, from the relevant events. You acknowledge and agree that neither Binance nor any Binance Affiliate is aware of any special circumstances pertaining to you, and that damages are an adequate remedy and that you shall not be entitled to any other claims or remedies at law or in equity, including but not limited to, any claim in rem, injunction, and/or specific performance.
 
-**30.2** **Limitations on liability**. Notwithstanding any other clause in these Terms, you hereby acknowledge and agree that in no event will we or any Binance Affiliate be responsible or liable to you or any other person or entity for:
+**30.2 Limitations on liability**. Notwithstanding any other clause in these Terms, you hereby acknowledge and agree that in no event will we or any Binance Affiliate be responsible or liable to you or any other person or entity for:
 
 a. any direct or indirect losses (including loss of profits, business or opportunities), damages, or costs, whether arising out of or in connection with the Binance Services or otherwise, including but not limited to:
 
@@ -596,29 +600,27 @@ xxiv. any Transactions, Instructions, or operations effected by you or purported
 
 b. any loss of business, profits, anticipated savings or opportunities, or any special, punitive, aggravated, incidental, indirect or consequential losses or damages, whether arising out of or in connection with our Sites, the Platform, your Binance Account, the Binance Services, these Terms, the Product Terms, the [Privacy Notice](https://www.binance.com/en/privacy) and/or any agreement entered into pursuant to, or in connection with, these Terms or otherwise; 
 
-c. any losses or damages you may incur due to Manifest Error and/or in the event of extreme market volatility and/or as a result of any cancellation/amendment of any Transactions, howsoever arising, whether direct or indirect, special or consequential, including, but not limited to, loss of profit and loss of opportunity even if Binance was aware  of the possibility of such loss or damage arising or if such loss or damage was reasonably foreseeable; and/or
+c. any losses or damages you may incur due to Manifest Error and/or in the event of extreme market volatility and/or as a result of any cancellation/amendment of any Transactions, howsoever arising, whether direct or indirect, special or consequential, including, but not limited to, loss of profit and loss of opportunity even if Binance was aware of the possibility of such loss or damage arising or if such loss or damage was reasonably foreseeable; and/or
 
 d. any losses forming part of a Claim that has not been commenced by way of formal legal action WITHIN ONE CALENDAR YEAR of the commencement of matters giving rise to the Claim. YOU AGREE AND ACKNOWLEDGE THAT THIS CLAUSE VARIES ANY LIMITATION PERIOD OTHERWISE APPLICABLE BY LAW, AND THAT IF APPLICABLE LAW PROHIBITS THIS, THIS CLAUSE WILL BE READ AS A LIMITATION PERIOD OF THE MINIMUM ENFORCEABLE LENGTH. WITHOUT PREJUDICE TO THE GENERALITY OF THE FOREGOING, YOUR ATTENTION IS ALSO DRAWN TO CLAUSE 32 AGREEING THAT CLAIMS SHALL BE RESOLVED EXCLUSIVELY BY WAY OF BINDING ARBITRATION.
 
-**30.3** **Damage or interruption**. We are not liable for any damage or interruptions caused by any computer viruses, spyware, scareware, Trojan horses, worms, or other malware that may affect your computer or other equipment, or any phishing, spoofing, or other attack. We advise the regular use of a reputable and readily available virus screening and prevention software. You should also be aware that SMS and email services are vulnerable to spoofing and phishing attacks and should use care in reviewing messages purporting to originate from us. You and, where relevant, your Permitted Users are responsible for all login credentials, including usernames and passwords and must keep security details safe at all times.
+**30.3 Damage or interruption**. We are not liable for any damage or interruptions caused by any computer viruses, spyware, scareware, Trojan horses, worms, or other malware that may affect your computer or other equipment, or any phishing, spoofing, or other attack. We advise the regular use of a reputable and readily available virus screening and prevention software. You should also be aware that SMS and email services are vulnerable to spoofing and phishing attacks and should use care in reviewing messages purporting to originate from us. You and, where relevant, your Permitted Users are responsible for all login credentials, including usernames and passwords and must keep security details safe at all times.
 
-**30.4** **Fiat Currency.** For the avoidance of doubt, any balance on your Binance Account displayed and denominated in a Fiat Currency shall not be taken to mean that Binance directly holds Fiat Currency, nor does it mean that Binance receives, holds, or releases any Fiat Currency or engages in deposit taking, remittance or similar activity in respect of Fiat Currency.
+**30.4 Fiat Currency.** For the avoidance of doubt, any balance on your Binance Account displayed and denominated in a Fiat Currency shall not be taken to mean that Binance directly holds Fiat Currency, nor does it mean that Binance receives, holds, or releases any Fiat Currency or engages in deposit taking, remittance or similar activity in respect of Fiat Currency.
 
 **RESOLVING DISPUTES: FORUM, ARBITRATION, CLASS ACTION WAIVER**
 
 **For the avoidance of doubt, nothing in this section will deprive you of any mandatory legal right from which you benefit under Applicable Law.**
 
-**31.** **Notice of Claim and Dispute Resolution Period**
+31.1. Notice of Claim and Dispute Resolution PeriodPlease contact Binance first if you have any concerns with the Services. Binance wants to address your concerns without resorting to formal legal proceedings, if possible. A ticket number will be assigned to you if your concerns cannot be addressed to your satisfaction at first instance. The issuance of the ticket number commences the internal dispute resolution procedure. Binance will attempt to resolve the dispute internally as soon as possible. The parties agree to negotiate in good faith to resolve the dispute (which discussions shall remain confidential and be subject to applicable rules protecting settlement discussions from use as evidence in any legal proceeding).
 
-31.1. Please contact Binance first if you have any concerns with the Services. Binance wants to address your concerns without resorting to formal legal proceedings, if possible. A ticket number will be assigned to you if your concerns cannot be addressed to your satisfaction at first instance. The issuance of the ticket number commences the internal dispute resolution procedure. Binance will attempt to resolve the dispute internally as soon as possible. The parties agree to negotiate in good faith to resolve the dispute (which discussions shall remain confidential and be subject to applicable rules protecting settlement discussions from use as evidence in any legal proceeding).
-
-31.2. In the event the dispute cannot be resolved satisfactorily, and you wish to assert a Claim against Binance, then you agree to set forth the basis of such Claim in writing in a “Notice of Claim,” as a form of prior notice to Binance. The Notice of Claim must (1) describe the nature and basis of the claim or dispute, (2) set forth the specific relief sought, (3) provide the original ticket number, and (4) include your custody account email. The Notice of Claim should be submitted to the following web address: [https://www.binance.com/en/chat](https://www.binance.com/en/chat).  After you have provided the Notice of Claim to Binance, the dispute referenced in the Notice of Claim may be submitted by either Binance or you to arbitration in accordance with the below clause (Agreement to Arbitrate). 
+31.2. In the event the dispute cannot be resolved satisfactorily, and you wish to assert a Claim against Binance, then you agree to set forth the basis of such Claim in writing in a “Notice of Claim,” as a form of prior notice to Binance. The Notice of Claim must (1) describe the nature and basis of the claim or dispute, (2) set forth the specific relief sought, (3) provide the original ticket number, and (4) include your custody account email. The Notice of Claim should be submitted to the following web address: [https://www.binance.com/en/chat](https://www.binance.com/en/chat). After you have provided the Notice of Claim to Binance, the dispute referenced in the Notice of Claim may be submitted by either Binance or you to arbitration in accordance with the below clause (Agreement to Arbitrate). 
 
 31.3. For the avoidance of doubt, the submission of a dispute to Binance for resolution internally and the delivery of a Notice of Claim to Binance are prerequisites to commencement of an arbitration proceeding (or any other legal proceeding).
 
 31.4. During the arbitration, the amount of any settlement offer made by you or Binance shall not be disclosed to the arbitrator.
 
-**32.** **Agreement to Arbitrate**
+**31\. Agreement to Arbitrate**
 
 32.1. Aside from where Applicable Law requires or provides you with a choice otherwise, you and Binance agree that, subject to the immediately preceding clause above (Notice of Claim and Dispute Resolution Period), any Claim shall be determined by mandatory final and binding individual (not class) arbitration administered by the Hong Kong International Arbitration Centre (“**HKIAC**”) in accordance with the HKIAC Rules for the time being in force, which rules are deemed incorporated by reference in this clause.
 
@@ -632,11 +634,11 @@ d. any losses forming part of a Claim that has not been commenced by way of form
 
 32.6. The arbitration provisions set forth in this clause will survive termination of these Terms.
 
-32.7. Limitation period for filing: Any arbitration against Binance must be commenced by filing and serving a Notice of Arbitration in accordance with the HKIAC Rules within one (1) year after the date that the user asserting the Claim first found out or reasonably should have found out the alleged act, omission or default giving rise to the Claim (“**Limitation Period**”).  For the avoidance of doubt, the Limitation Period shall include the Dispute Resolution Period set out at clause 31.1.  There shall be no right to any remedy or relief for any Claim by the user if the Notice of Arbitration in respect of that Claim is not filed and served on Binance within that Limitation Period.  If the Limitation Period is contrary to applicable law, the user shall be required to bring any Claim against Binance within the shortest time period permitted by the applicable law. A Notice of Arbitration may be served on Binance in accordance with the Applicable Laws and rules of service.
+32.7. Limitation period for filing: Any arbitration against Binance must be commenced by filing and serving a Notice of Arbitration in accordance with the HKIAC Rules within one (1) year after the date that the user asserting the Claim first found out or reasonably should have found out the alleged act, omission or default giving rise to the Claim (“**Limitation Period**”). For the avoidance of doubt, the Limitation Period shall include the Dispute Resolution Period set out at clause 31.1. There shall be no right to any remedy or relief for any Claim by the user if the Notice of Arbitration in respect of that Claim is not filed and served on Binance within that Limitation Period. If the Limitation Period is contrary to applicable law, the user shall be required to bring any Claim against Binance within the shortest time period permitted by the applicable law. A Notice of Arbitration may be served on Binance in accordance with the Applicable Laws and rules of service.
 
 32.8. Notice: if Binance commences arbitration against you, Binance will give you notice at the email address or mailing address you have provided. You agree that any notice sent to this email or mailing address shall be deemed effective for all purposes, including without limitation to determinations of the adequacy of service. It is your obligation to ensure that the email address and/or mailing address on file with Binance is up-to-date and accurate.
 
-**33.** **Confidentiality**
+**32\. Confidentiality**
 
 **33.1.** The parties agree that the arbitration shall be kept confidential. The existence of the arbitration, the existence or content of the Claim, all documents and information provided or exchanged in connection with the arbitration, and any submissions, orders or awards made in the arbitration shall be kept confidential and no party shall disclose any of the foregoing to any third party except the tribunal, the HKIAC, the parties, their counsels, experts, witnesses, accountants and auditors, insurers and reinsurers, and any other persons necessary to the conduct of the arbitration. Notwithstanding the foregoing, a party may disclose such confidential information:
 
@@ -650,57 +652,57 @@ d. to the extent that the relevant confidential information is in the public dom
 
 This term of confidentiality in this clause shall survive termination of these Terms and conclusion or stay of any arbitration brought pursuant to these Terms.
 
-**34.** **Governing law**
+**33\. Governing law**
 
-Aside from where Applicable Law requires or provides you with a choice otherwise, these Terms (including this arbitration agreement) shall be governed by, and construed in accordance with, the laws of Hong Kong.
+Aside from where Applicable Law requires or provides you with a choice otherwise, these Terms (including this arbitration agreement) shall be governed by, and construed in accordance with laws of Hong Kong .
 
-**35.** **Class action waiver**
+**34\. Class action waiver**
 
 You and Binance agree that any Claims shall be brought against Binance in an arbitration on an individual basis only and not as a plaintiff or class member in a purported class or representative action. You further agree to waive any right for such Claims to be brought, heard, or arbitrated as a class, collective, representative, or private attorney general action, to the extent permissible by applicable law. Combining or consolidating individual arbitrations into a single arbitration is not permitted without the consent of Binance.
 
 **GENERAL** 
 
-**36.** **General terms**
+**35\. General terms**
 
-36.1. **Applicable Law**. You and any Permitted User must comply with all Applicable Law, licensing requirements and third party rights (including data privacy laws and anti-money laundering and countering the financing of terrorism laws) in your use of the Binance Services, your Binance Account and the Platform.
+35.1. **Applicable Law**. You and any Permitted User must comply with all Applicable Law, licensing requirements and third party rights (including data privacy laws and anti-money laundering and countering the financing of terrorism laws) in your use of the Binance Services, your Binance Account and the Platform.
 
-36.2. **Notices**. We may give notice by email to your Email Account. It is your responsibility to ensure that the Email Account is up to date and accurate. Notices may be given, and are deemed to be received, if sent to your Email Account, whether or not a notice of delivery failure is received.
+35.2. **Notices**. We may give notice by email to your Email Account. It is your responsibility to ensure that the Email Account is up to date and accurate. Notices may be given, and are deemed to be received, if sent to your Email Account, whether or not a notice of delivery failure is received.
 
 You may give us notices only as we direct, which may change from time to time. 
 
 Any notices, consent or other communication given under these Terms must be in writing, in English, and signed or otherwise authorised by the party giving it.
 
-36.3. **Announcements**. All official announcements, news, promotions, competitions and Airdrops will be listed on the Website. These announcements are important, and may relate to issues that may impact the value of your Digital Assets, or their security. You are responsible for monitoring the Website and reading and considering these announcements.
+35.3. **Announcements**. All official announcements, news, promotions, competitions and Airdrops will be listed on the Website. These announcements are important, and may relate to issues that may impact the value of your Digital Assets, or their security. You are responsible for monitoring the Website and reading and considering these announcements.
 
-36.4. **Entire agreement**. The Terms, together with any applicable Product Terms, constitute the whole agreement between you and us with respect to the Binance Services. Each party acknowledges that it has not relied on, and shall have no right or remedy in respect of, any statement, representation, assurance or warranty (whether made negligently or innocently) other than as expressly set out in the Terms or any Product Terms.
+35.4. **Entire agreement**. The Terms, together with any applicable Product Terms, constitute the whole agreement between you and us with respect to the Binance Services. Each party acknowledges that it has not relied on, and shall have no right or remedy in respect of, any statement, representation, assurance or warranty (whether made negligently or innocently) other than as expressly set out in the Terms or any Product Terms.
 
-36.5. **Assignment**. You may not assign or transfer any of your rights or obligations under the Terms without our prior written consent, which may, in some cases, require additional information to be provided or enhanced due diligence to be performed. However, we may assign or transfer any of our rights or obligations under the Terms at any time to anyone else, including, without limitation, in connection with any merger, acquisition, or other corporate reorganisation involving Binance.
+35.5. **Assignment**. You may not assign or transfer any of your rights or obligations under the Terms without our prior written consent, which may, in some cases, require additional information to be provided or enhanced due diligence to be performed. However, we may assign or transfer any of our rights or obligations under the Terms at any time to anyone else, including, without limitation, in connection with any merger, acquisition, or other corporate reorganisation involving Binance.
 
-36.6. **Invalidity**. If, at any time, any clause or sub-clause of the Terms is or becomes illegal, invalid, or unenforceable in any respect, neither the legality, validity or enforceability of the remaining clauses or sub-clauses will in any way be affected or impaired.
+35.6. **Invalidity**. If, at any time, any clause or sub-clause of the Terms is or becomes illegal, invalid, or unenforceable in any respect, neither the legality, validity or enforceability of the remaining clauses or sub-clauses will in any way be affected or impaired.
 
-36.7. **Records**. You agree that we may record any telephone, email and chat conversations with you, as well as any other forms of communications, including communication used to give Instructions or effect Transactions, between you and us, and that the recordings may be used as evidence in any proceedings relating to any agreement with you. These records will be our sole property.
+35.7. **Records**. You agree that we may record any telephone, email and chat conversations with you, as well as any other forms of communications, including communication used to give Instructions or effect Transactions, between you and us, and that the recordings may be used as evidence in any proceedings relating to any agreement with you. These records will be our sole property.
 
-36.8. **Language**. These Terms may be translated into a language other than the English language. Any such translation is provided solely for your convenience. In the event of inconsistency or ambiguity, the English text will prevail.
+35.8. **Language**. These Terms may be translated into a language other than the English language. Any such translation is provided solely for your convenience. In the event of inconsistency or ambiguity, the English text will prevail.
 
-36.9. **Third party rights**. Other than in relation to Binance Affiliates, nothing expressed or referred to in these Terms will be construed to give any person other than the parties to these Terms any legal or equitable right, remedy, or claim under or with respect to these Terms or any clause or sub-clause of these Terms. The Terms and all of its clauses and sub-clauses are for the sole and exclusive benefit of the parties to these Terms and their successors and permitted assigns.
+35.9. **Third party rights**. Other than in relation to Binance Affiliates, nothing expressed or referred to in these Terms will be construed to give any person other than the parties to these Terms any legal or equitable right, remedy, or claim under or with respect to these Terms or any clause or sub-clause of these Terms. The Terms and all of its clauses and sub-clauses are for the sole and exclusive benefit of the parties to these Terms and their successors and permitted assigns.
 
-36.10. **Survival**. All clauses and sub-clauses of these Terms, which by their nature extend beyond the expiration or termination of these Terms, will continue to be binding and operate after the termination or expiration of these Terms.
+35.10. **Survival**. All clauses and sub-clauses of these Terms, which by their nature extend beyond the expiration or termination of these Terms, will continue to be binding and operate after the termination or expiration of these Terms.
 
-36.11. **Relationship of the parties**. Binance is not an agent of you in the performance of these Terms. These Terms shall not be interpreted as facts or evidence of an association, joint venture, partnership, or franchise between the parties.
+35.11. **Relationship of the parties**. Binance is not an agent of you in the performance of these Terms. These Terms shall not be interpreted as facts or evidence of an association, joint venture, partnership, or franchise between the parties.
 
-36.12. **Digital Assets.** We record in your Binance Account the quantity and type of any Digital Assets that are held to your credit. Digital Assets held by Binance to your credit will not be segregated on-chain in different wallets from Digital Assets held to the credit of other users or Digital Assets maintained by Binance for operating and business purposes. Binance uses an internal ledger to record customer entitlements to the quantity and type of Digital Assets. Each user will have an account which is a ledger-based (off-chain) account (or sub-account) within the Binance system with a unique identifier (UID) and associated login credentials, against which the relevant user credit balances are recorded. Binance is not a trustee of, and does not owe any trustee duties in relation to, any Digital Assets held to your credit. When you Instruct Binance to transfer or otherwise deal with Digital Assets, Binance will not use any specifically identifiable Digital Assets to act on your Instructions.  Subject to these Terms, Binance will use Digital Assets in the same quantity and of the same type as those credited to your Binance Account when acting on your Instructions. Similarly, you will not have the right to recover any specific Digital Assets, rather you will have the right to receive the same quantity and same type of Digital Assets as those credited to your Binance Account.
+35.12. **Digital Assets.** We record in your Binance Account the quantity and type of any Digital Assets that are held to your credit. Digital Assets held by Binance to your credit will not be segregated on-chain in different wallets from Digital Assets held to the credit of other users or Digital Assets maintained by Binance for operating and business purposes. Binance uses an internal ledger to record customer entitlements to the quantity and type of Digital Assets. Each user will have an account which is a ledger-based (off-chain) account (or sub-account) within the Binance system with a unique identifier (UID) and associated login credentials, against which the relevant user credit balances are recorded. Binance is not a trustee of, and does not owe any trustee duties in relation to, any Digital Assets held to your credit. When you Instruct Binance to transfer or otherwise deal with Digital Assets, Binance will not use any specifically identifiable Digital Assets to act on your Instructions. Subject to these Terms, Binance will use Digital Assets in the same quantity and of the same type as those credited to your Binance Account when acting on your Instructions. Similarly, you will not have the right to recover any specific Digital Assets, rather you will have the right to receive the same quantity and same type of Digital Assets as those credited to your Binance Account.
 
-36.13. **Force Majeure**. We will not be liable for any delay or failure to perform as required by these Terms to the extent the delay or failure is caused by a Force Majeure Event.
+35.13. **Force Majeure**. We will not be liable for any delay or failure to perform as required by these Terms to the extent the delay or failure is caused by a Force Majeure Event.
 
-36.14. **No waiver**. No delay or omission by us in exercising any right or remedy under the Terms will operate as a waiver of the future exercise of that right or remedy or of any other rights or remedies under the Terms. The rights and remedies provided in the Terms are cumulative and not exclusive of any rights or remedies provided by Applicable Law.
+35.14. **No waiver**. No delay or omission by us in exercising any right or remedy under the Terms will operate as a waiver of the future exercise of that right or remedy or of any other rights or remedies under the Terms. The rights and remedies provided in the Terms are cumulative and not exclusive of any rights or remedies provided by Applicable Law.
 
-36.15. **Set-off**. In addition to any legal or other remedy available under the Terms or by law, we may set-off any amounts you owe to us under the Terms or otherwise. You must pay all sums that you owe to us free and clear without any set-off, counterclaim, deduction or withholding of any kind, save as may be required by Applicable Law.
+35.15. **Set-off**. In addition to any legal or other remedy available under the Terms or by law, we may set-off any amounts you owe to us under the Terms or otherwise. You must pay all sums that you owe to us free and clear without any set-off, counterclaim, deduction or withholding of any kind, save as may be required by Applicable Law.
 
-36.16. **Privacy of others**. If you receive information about another user through the Platform or from utilising the Binance Services, you must keep the information confidential and only use it in connection with the Binance Services and always in accordance with Applicable Law. You must not disclose or distribute any user information to a third party or use the information in any manner except as reasonably necessary to effect a Transaction.
+35.16. **Privacy of others**. If you receive information about another user through the Platform or from utilising the Binance Services, you must keep the information confidential and only use it in connection with the Binance Services and always in accordance with Applicable Law. You must not disclose or distribute any user information to a third party or use the information in any manner except as reasonably necessary to effect a Transaction.
 
-36.17. **Publication of breaches.** Where you have breached these Terms, Binance may publish, or otherwise provide its users with details of the breach, including any information that you have provided Binance. Binance may only do so where it determines that doing so is necessary for the protection of other users, and consistent with Applicable Law.
+35.17. **Publication of breaches.** Where you have breached these Terms, Binance may publish, or otherwise provide its users with details of the breach, including any information that you have provided Binance. Binance may only do so where it determines that doing so is necessary for the protection of other users, and consistent with Applicable Law.
 
-36.18. **Death of Binance Account holder**. In the event of your death or incapacity, the representative(s) or legal beneficiary/beneficiaries of your estate may give us written notice. If we have reason to believe you have died, we may suspend your Binance Account. Your Binance Account will be suspended until: 
+35.18. **Death of Binance Account holder**. In the event of your death or incapacity, the representative(s) or legal beneficiary/beneficiaries of your estate may give us written notice. If we have reason to believe you have died, we may suspend your Binance Account. Your Binance Account will be suspended until: 
 
 a. a representative of your estate or authorised beneficiary completes a successful inheritance application to receive the assets in your Binance Account in accordance with our requirements which may be amended from time to time without notice; ; or
 
@@ -708,11 +710,11 @@ b. you provide satisfactory proof that you are not deceased. 
 
 Our ability to provide your representative(s) with the assets in your Binance Account is subject to the restrictions imposed by Applicable Law and these Terms. We do not commit to any particular timeline for the transfer of assets held to the credit of your Binance Account.
 
-36.19. **Tax**. It is your responsibility to determine what, if any, taxes apply to the payments you make or receive, and it is your responsibility to collect, report, and remit the correct tax to the appropriate tax authority. You agree that we are not responsible for determining whether any taxes apply to your use of the Binance Services, or for collecting, reporting or remitting any taxes arising from any Transaction or use of the Binance Services. 
+35.19. **Tax**. It is your responsibility to determine what, if any, taxes apply to the payments you make or receive, and it is your responsibility to collect, report, and remit the correct tax to the appropriate tax authority. You agree that we are not responsible for determining whether any taxes apply to your use of the Binance Services, or for collecting, reporting or remitting any taxes arising from any Transaction or use of the Binance Services. 
 
 You acknowledge that we may make certain reports to tax authorities regarding Transactions made on the Platform, and that we may, in our sole discretion or as required by Applicable Law, provide you with additional documentation or records needed by you to calculate any tax obligations. We may also withhold and deduct at source any taxes due under Applicable Law in our sole discretion.
 
-**37.** **Definitions and interpretation**
+**36\. Definitions and interpretation**
 
 In these Terms:
 
@@ -740,7 +742,7 @@ g. except where the context requires others, the following terms shall have the 
 
 **Account History** means the written record (including electronic records) of your Transactions and your Binance Account.
 
-Airdrop means the attempted distribution or distribution by a Digital Asset network of any Digital Asset to Digital Asset addresses of a supported network.
+**Airdrop** means the attempted distribution or distribution by a Digital Asset network of any Digital Asset to Digital Asset addresses of a supported network.
 
 **API** means application program interface.
 
@@ -834,7 +836,7 @@ k. an event which significantly disrupts the market for Digital Assets, which co
 
 **Mobile App** means any mobile application developed or provided by us or any of the Binance Affiliates that enables you to use or otherwise access Binance Services.
 
-Network Event means in relation to a Digital Asset, any event (other than an Airdrop or Fork) in respect of the blockchain or the smart contract that underlies a Digital Asset, which is beyond Binance’s control, and results in either (a) a loss of control or ownership by Binance or a third party of any amount of such Digital Asset; or (b) transaction records on the blockchain being altered, reversed or otherwise invalidated, whether by way of a fraudulent act or consensus, which shall include without limitation any double spending attack, 51-percent attack, or blockchain reorganization, in each case as determined by Binance in good faith and in its sole discretion.
+**Network Event** means in relation to a Digital Asset, any event (other than an Airdrop or Fork) in respect of the blockchain or the smart contract that underlies a Digital Asset, which is beyond Binance’s control, and results in either (a) a loss of control or ownership by Binance or a third party of any amount of such Digital Asset; or (b) transaction records on the blockchain being altered, reversed or otherwise invalidated, whether by way of a fraudulent act or consensus, which shall include without limitation any double spending attack, 51-percent attack, or blockchain reorganization, in each case as determined by Binance in good faith and in its sole discretion.
 
 **Permitted User** means any person identified by you and communicated to us, in accordance with these Terms, that is authorised to act on a user’s behalf with respect to any Corporate Binance Account, or with our prior written consent, on behalf of a third party with respect to a Binance Sub-Account associated with a Corporate Binance Account.
 
@@ -846,7 +848,7 @@ Network Event means in relation to a Digital Asset, any event (other than an Air
 
 **Regulatory Authority** means any foreign, domestic, state, federal, cantonal, municipal or local governmental, executive, legislative, judicial, administrative, supervisory or regulatory authority, agency, quasi-governmental authority, court, commission, government organisation, self-regulatory organisation having regulatory authority, tribunal, arbitration tribunal or panel or supra-national organisation, or any division or instrumentality thereof, including any tax authority.
 
-**Restricted Person** means a person or legal entity who (a) is included in any trade embargoes or economic sanctions, terrorist or corrupt foreign officials list (such as the United Nations Security Council Sanctions List,  issued by a government agency including the list of specially designated nationals maintained by the office of foreign assets control of the U.S. Department of the Treasury (OFAC), or the denied persons or entity list of the U.S. Department of Commerce), or by the United Kingdom, European Union, Canada) tor (b) resides, or is established, or has operations in, in any country listed in the [List of Prohibited Countries](https://www.binance.com/en/legal/list-of-prohibited-countries).
+**Restricted Person** means a person or legal entity who is (a) named on, or owned or controlled by any person or legal entity named on the lists maintained by the United Nations Security Council, the European Union, and the United States (including but not limited to the List of Specially Designated Nationals and Blocked Persons maintained by the oOffice of Foreign Assets Control of the U.S. Department of the Treasury (OFAC)) or (b) located, incorporated, otherwise established in, or resident in any territory in the [List of Prohibited Countries](https://www.binance.com/en/legal/list-of-prohibited-countries).
 
 **Risk Warning** means the general risk warning published on the Website.
 
@@ -872,19 +874,4 @@ c. any other security incident (including a cyber-security attack) affecting you
 
 **User Materials** means the Intellectual Property Rights in any reviews, posts, information, data, and comments you or other users provide to us on the Sites (through our “Contact Us” pages or otherwise), the Platform, through use of Binance Services, or otherwise.
 
-**Website** means the website located at [www.binance.com](http://www.binance.com/). 
-
-**Product Terms**
-
-Please note, some products may not be available in your location..
-
-|     |     |     |
-| --- | --- | --- |
-| [Auto-Invest](https://www.binance.com/en/terms-autoinvest) | [BLVT](https://www.binance.com/en/leveraged-tokens/agreement) | [Cloud Mining](https://www.binance.com/en/terms-cloud-mining) |
-| [Convert](https://www.binance.com/en/terms-convert) | [Crypto Loan](https://www.binance.com/en/terms-crypto-loans) | [ETH Staking](https://www.binance.com/en/terms-ETH-2-0-staking) |
-| [Fiat](https://www.binance.com/en/legal/terms-fiat) | [Fixed Rate Loan](https://www.binance.com/en/about-legal/terms-fixed-rate-loan) | [Futures](https://www.binance.com/en/binance-futures-services-agreement) |
-| [Gift Card](https://www.binance.com/en/legal/terms-gift-card) | [Launchpool](https://www.binance.com/en/about-legal/terms-launchpool) | [Megadrop](https://www.binance.com/en/about-legal/terms-megadrop) |
-| [Mining Pool](https://www.binance.com/en/terms-binance-pool) | [NFT Staking](https://www.binance.com/en/legal/terms-nft-staking) | [On Chain Yields](https://www.binance.com/en/about-legal/terms-on-chain-yields) |
-| [Options](https://www.binance.com/en/legal/terms-options) | [OTC Terms](https://www.binance.com/en/terms-otc) | [Pay](https://www.binance.com/en/legal/terms-pay) |
-| [P2P](https://www.binance.com/en/terms-p2p) | [Simple Earn](https://www.binance.com/en/terms-simple-earn) | [Sol Staking](https://www.binance.com/en/about-legal/terms-sol-staking) |
-| [Spot](https://www.binance.com/en/terms-spot) | [Swap](https://www.binance.com/en/terms-swap-farming) | [Web3 Wallet](https://www.binance.com/en/defiwallet/term-of-use) |
+**Website** means the website located at [www.binance.com](http://www.binance.com/).
