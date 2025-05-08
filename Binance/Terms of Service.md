@@ -848,7 +848,7 @@ k. an event which significantly disrupts the market for Digital Assets, which co
 
 **Regulatory Authority** means any foreign, domestic, state, federal, cantonal, municipal or local governmental, executive, legislative, judicial, administrative, supervisory or regulatory authority, agency, quasi-governmental authority, court, commission, government organisation, self-regulatory organisation having regulatory authority, tribunal, arbitration tribunal or panel or supra-national organisation, or any division or instrumentality thereof, including any tax authority.
 
-**Restricted Person** means a person or legal entity who is (a) named on, or owned or controlled by any person or legal entity named on the lists maintained by the United Nations Security Council, the European Union, and the United States (including but not limited to the List of Specially Designated Nationals and Blocked Persons maintained by the oOffice of Foreign Assets Control of the U.S. Department of the Treasury (OFAC)) or (b) located, incorporated, otherwise established in, or resident in any territory in the [List of Prohibited Countries](https://www.binance.com/en/legal/list-of-prohibited-countries).
+**Restricted Person** means a person or legal entity who is (a) named on, or owned or controlled by any person or legal entity named on the lists maintained by the United Nations Security Council, the European Union, the United States, or any other sanctions authority as determined by Binance from time to time (including but not limited to the List of Specially Designated Nationals and Blocked Persons maintained by the Office of Foreign Assets Control of the U.S. Department of the Treasury (OFAC)) or (b) located, incorporated, otherwise established in, or resident in any territory in the [List of Prohibited Countries](https://www.binance.com/en/legal/list-of-prohibited-countries).
 
 **Risk Warning** means the general risk warning published on the Website.
 
@@ -874,4 +874,19 @@ c. any other security incident (including a cyber-security attack) affecting you
 
 **User Materials** means the Intellectual Property Rights in any reviews, posts, information, data, and comments you or other users provide to us on the Sites (through our “Contact Us” pages or otherwise), the Platform, through use of Binance Services, or otherwise.
 
-**Website** means the website located at [www.binance.com](http://www.binance.com/).
+**Website** means the website located at [www.binance.com](http://www.binance.com/). 
+
+**Product Terms**
+
+Please note, some products may not be available in your location..
+
+|     |     |     |
+| --- | --- | --- |
+| [Auto-Invest](https://www.binance.com/en/terms-autoinvest) | [BLVT](https://www.binance.com/en/leveraged-tokens/agreement) | [Cloud Mining](https://www.binance.com/en/terms-cloud-mining) |
+| [Convert](https://www.binance.com/en/terms-convert) | [Crypto Loan](https://www.binance.com/en/terms-crypto-loans) | [ETH Staking](https://www.binance.com/en/terms-ETH-2-0-staking) |
+| [Fiat](https://www.binance.com/en/legal/terms-fiat) | [Fixed Rate Loan](https://www.binance.com/en/about-legal/terms-fixed-rate-loan) | [Futures](https://www.binance.com/en/binance-futures-services-agreement) |
+| [Gift Card](https://www.binance.com/en/legal/terms-gift-card) | [Launchpool](https://www.binance.com/en/about-legal/terms-launchpool) | [Megadrop](https://www.binance.com/en/about-legal/terms-megadrop) |
+| [Mining Pool](https://www.binance.com/en/terms-binance-pool) | [NFT Staking](https://www.binance.com/en/legal/terms-nft-staking) | [On Chain Yields](https://www.binance.com/en/about-legal/terms-on-chain-yields) |
+| [Options](https://www.binance.com/en/legal/terms-options) | [OTC Terms](https://www.binance.com/en/terms-otc) | [Pay](https://www.binance.com/en/legal/terms-pay) |
+| [P2P](https://www.binance.com/en/terms-p2p) | [Simple Earn](https://www.binance.com/en/terms-simple-earn) | [Sol Staking](https://www.binance.com/en/about-legal/terms-sol-staking) |
+| [Spot](https://www.binance.com/en/terms-spot) | [Swap](https://www.binance.com/en/terms-swap-farming) | [Web3 Wallet](https://www.binance.com/en/defiwallet/term-of-use) |
