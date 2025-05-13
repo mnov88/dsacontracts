@@ -167,7 +167,9 @@ Blockworks publishes news at the sole discretion of our editorial staff, except 
 AI and Generative Tools
 -----------------------
 
-Blockworks does not currently use AI or generative text tools in its journalism. We are experimenting with using imagery created by AI, and we attribute these images accordingly. When (and if) we use AI in any of our writing, we will update this page and note that AI tools have been used in producing any text on our Editorial pages.
+Blockworks journalists and editors may use AI as an additive tool in the reporting process where outputs are independently checked for accuracy. Examples of production tools that involve AI include Grammarly, Otter, and ChatGPT as a research tool. 
+
+Additionally, we have experimented with using imagery created by AI, and we attribute these images accordingly.
 
 Ownership
 ---------
@@ -186,4 +188,4 @@ If you have news tips, suggestions, a request for correction, or any other feedb
 
 If you wish to contact the writer of a story directly, you can find contact information for our staff [here](https://blockworks.co/sitemap/authors).
 
-_Last updated May 31, 2023_
+_Last updated May 12, 202_5
