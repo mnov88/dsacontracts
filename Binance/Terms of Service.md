@@ -888,5 +888,5 @@ Please note, some products may not be available in your location..
 | [Launchpool](https://www.binance.com/en/about-legal/terms-launchpool) | [Megadrop](https://www.binance.com/en/about-legal/terms-megadrop) | [Mining Pool](https://www.binance.com/en/terms-binance-pool) |
 | [NFT Staking](https://www.binance.com/en/legal/terms-nft-staking) | [On Chain Yields](https://www.binance.com/en/about-legal/terms-on-chain-yields) | [Options](https://www.binance.com/en/legal/terms-options) |
 | [OTC Terms](https://www.binance.com/en/terms-otc) | [Pay](https://www.binance.com/en/legal/terms-pay) | [P2P](https://www.binance.com/en/terms-p2p) |
-| [Simple Earn](https://www.binance.com/en/terms-simple-earn) | [Sol Staking](https://www.binance.com/en/about-legal/terms-sol-staking) | [Spot](https://www.binance.com/en/terms-spot) |
-| [Web3 Wallet](https://www.binance.com/en/defiwallet/term-of-use) |     |     |
+| [Simple Earn](https://www.binance.com/en/terms-simple-earn) | Soft Staking | [Sol Staking](https://www.binance.com/en/about-legal/terms-sol-staking) |
+| [Spot](https://www.binance.com/en/terms-spot) | [Web3 Wallet](https://www.binance.com/en/defiwallet/term-of-use) |     |
