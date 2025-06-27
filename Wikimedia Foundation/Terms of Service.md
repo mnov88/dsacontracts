@@ -3,8 +3,9 @@
 Wikimedia Foundation Terms of Use
 =================================
 
- 3 languages
+ 4 languages
 
+* [العربية](https://ar.wikipedia.org/wiki/%D9%88%D9%8A%D9%83%D9%8A%D8%A8%D9%8A%D8%AF%D9%8A%D8%A7:%D8%B4%D8%B1%D9%88%D8%B7_%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85 "ويكيبيديا:شروط الاستخدام – Arabic")
 * [English](https://en.wikipedia.org/wiki/Wikipedia:Terms_of_use "Wikipedia:Terms of use – English")
 * [ꠍꠤꠟꠐꠤ](https://syl.wikipedia.org/wiki/%EA%A0%83%EA%A0%81%EA%A0%87%EA%A0%A4%EA%A0%99%EA%A0%A4%EA%A0%92%EA%A0%A4%EA%A0%80:%EA%A0%9B%EA%A0%A6%EA%A0%9B%EA%A0%80%EA%A0%9E_%EA%A0%87%EA%A0%9E%EA%A0%A3%EA%A0%9E_%EA%A0%A1%EA%A0%9E%EA%A0%86%EA%A0%94%EA%A0%A3%EA%A0%81%EA%A0%98 "ꠃꠁꠇꠤꠙꠤꠒꠤꠀ:ꠛꠦꠛꠀꠞ ꠇꠞꠣꠞ ꠡꠞ꠆ꠔꠣꠁꠘ – Sylheti")
 * [中文](https://zh.wikipedia.org/wiki/Wikipedia:%E4%BD%BF%E7%94%A8%E6%9D%A1%E6%AC%BE "Wikipedia:使用条款 – Chinese")
@@ -82,7 +83,7 @@ Other languages:
 * [Latina](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/la "Policy:Terms of Use/la (0% translated)")
 * [Lëtzebuergesch](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/lb "Policy:Terms of Use/lb (5% translated)")
 * [Madhurâ](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/mad "Policy:Terms of Use/mad (6% translated)")
-* [Malti](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/mt "Policy:Terms of Use/mt (94% translated)")
+* [Malti](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/mt "Policy:Terms of Use/mt (100% translated)")
 * [Nederlands](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/nl "Policy:Terms of Use/nl (100% translated)")
 * [Qaraqalpaqsha](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/kaa "Policy:Terms of Use/kaa (0% translated)")
 * [Ripoarisch](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/ksh "Policy:Terms of Use/ksh (18% translated)")
@@ -110,7 +111,7 @@ Other languages:
 * [italiano](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/it "Policy:Terms of Use/it (100% translated)")
 * [kurdî](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/ku "Policy:Terms of Use/ku (3% translated)")
 * [latviešu](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/lv "Policy:Terms of Use/lv (94% translated)")
-* [lietuvių](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/lt "Policy:Terms of Use/lt (94% translated)")
+* [lietuvių](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/lt "Policy:Terms of Use/lt (99% translated)")
 * [magyar](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/hu "Policy:Terms of Use/hu (100% translated)")
 * [norsk bokmål](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/nb "Policy:Terms of Use/nb (29% translated)")
 * [occitan](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/oc "Policy:Terms of Use/oc (9% translated)")
@@ -120,8 +121,8 @@ Other languages:
 * [română](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/ro "Policy:Terms of Use/ro (100% translated)")
 * [sardu](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/sc "Policy:Terms of Use/sc (2% translated)")
 * [shqip](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/sq "Policy:Terms of Use/sq (8% translated)")
-* [slovenčina](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/sk "Policy:Terms of Use/sk (94% translated)")
-* [slovenščina](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/sl "Policy:Terms of Use/sl (94% translated)")
+* [slovenčina](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/sk "Policy:Terms of Use/sk (100% translated)")
+* [slovenščina](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/sl "Policy:Terms of Use/sl (100% translated)")
 * [suomi](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/fi "Policy:Terms of Use/fi (94% translated)")
 * [svenska](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/sv "Policy:Terms of Use/sv (100% translated)")
 * [vèneto](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/vec "Policy:Terms of Use/vec (3% translated)")
