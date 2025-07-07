@@ -16,7 +16,7 @@ Choose a Google product
 * [![](//fonts.gstatic.com/s/i/productlogos/play_prism/v8/web-64dp/logo_play_prism_color_1x_web_64dp.png)
     
     ### Google Play](https://support.google.com/googleplay?hl=en-GB)
-* [![](//www.gstatic.com/images/branding/googleg/1x/googleg_standard_color_64dp.png)
+* [![](//www.gstatic.com/images/branding/googleg_gradient/1x/googleg_gradient_standard_40dp.png)
     
     ### Web Search](https://support.google.com/websearch?hl=en-GB)
 * [![](//storage.googleapis.com/support-kms-prod/bJppRS0Z8FmVujFmM7KFHADzbq3L0PPb1Wpj)
@@ -145,8 +145,8 @@ Consumer
 * [### Snapseed](https://support.google.com/snapseed?hl=en-GB)
 * [### Google Wifi](https://support.google.com/wifi?hl=en-GB)
 * [### Fitbit](https://support.google.com/fitbit?hl=en-GB)
-* [### Google Workspace Individual](https://support.google.com/google-workspace-individual?hl=en-GB)
 * [### My Maps](https://support.google.com/mymaps?hl=en-GB)
+* [### Google Workspace Individual](https://support.google.com/google-workspace-individual?hl=en-GB)
 * [### Daydream](https://support.google.com/daydream?hl=en-GB)
 * [### Google Kids Space](https://support.google.com/kidsspace?hl=en-GB)
 * [### Wear OS by Google](https://support.google.com/wearos?hl=en-GB)
