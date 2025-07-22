@@ -51,6 +51,8 @@ For users outside the European Economic Area and Switzerland that are registered
 
 For users within the European Economic Area and Switzerland (excluding the countries referenced in the table above), Nest Services Limited is your operating entity and Nest Services Limited is a joint controller with BSHL. BSHL has primary responsibility for your personal data. 
 
+In the European Economic Area for data protection matters, VeraSafe has been appointed as Nest Services Limited's representative, pursuant to Article 27 of the General Data Protection Regulation of the European Union. If you are in the European Economic Area, VeraSafe can be contacted in addition to Binance’s Data Protection Officer, only on matters related to the processing of personal data. To make such an inquiry, please contact VeraSafe using this contact form: [https://verasafe.com/public-resources/contact-data-protection-representative](https://verasafe.com/public-resources/contact-data-protection-representative)  or via telephone at: +420 228 881 031. Alternatively, VeraSafe can be contacted at: VeraSafe Ireland Ltd, Unit 3D North Point House, North Point Business Park, New Mallow Road, Cork, T23AT2P, Ireland.
+
 3. **What Personal Data does Binance collect and process?**
     
 
