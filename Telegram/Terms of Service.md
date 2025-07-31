@@ -400,6 +400,8 @@ Users whose publications were taken down in connection with the TCO Regulation c
 * by writing to EDSR at Avenue Huart Hamoir 71, 1030 Brussels, Belgium, or
 * by contacting the [@EURegulation](https://t.me/EURegulation) bot on Telegram and using the command `/tco_ask`.
 
+Requests can be accepted in English and French.
+
 #### [](#q-is-telegram-a-very-large-online-platform-according-to-the-eu-d)Q: Is Telegram a “very large online platform” according to the EU Digital Services Act?
 
 No. The EU Digital Services Act (DSA) requires certain services (which it describes as “online platforms”) to publish information about their average monthly active users in the European Union.
