@@ -60,3 +60,7 @@ Some non-essential elements of the services provided by Telegram may qualify as 
 In line with the DSA, Telegram publishes transparency reports covering content moderation, handling complaints, and official requests:
 
 * [Telegram's DSA Transparency Report for the period from 17 February 2024 to 17 February 2025](https://telegram.org/tos/eu-dsa/transparency-2025)
+
+In line with Regulation (EU) 2021/784 of the European Parliament and of the Council of 29 April 2021 on addressing the dissemination of terrorist content online (**“TCO Regulation”**), Telegram publishes transparency reports under Article 7 of the TCO Regulation.
+
+* [Telegram's transparency reports under the TCO Regulation](https://telegram.org/tos/eu/transparency-tco)
