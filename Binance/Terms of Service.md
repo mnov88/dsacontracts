@@ -882,12 +882,12 @@ Please note, some products may not be available in your location..
 
 |     |     |     |
 | --- | --- | --- |
-| [Auto-Invest](https://www.binance.com/en/terms-autoinvest) | Buy&Sell | [Cloud Mining](https://www.binance.com/en/terms-cloud-mining) |
-| [Convert](https://www.binance.com/en/terms-convert) | [Crypto Loan](https://www.binance.com/en/terms-crypto-loans) | [ETH Staking](https://www.binance.com/en/terms-ETH-2-0-staking) |
-| [Fiat](https://www.binance.com/en/legal/terms-fiat) | [Fixed Rate Loan](https://www.binance.com/en/about-legal/terms-fixed-rate-loan) | [Futures](https://www.binance.com/en/binance-futures-services-agreement) |
-| [Gift Card](https://www.binance.com/en/legal/terms-gift-card) | [Launchpool](https://www.binance.com/en/about-legal/terms-launchpool) | [Megadrop](https://www.binance.com/en/about-legal/terms-megadrop) |
-| [Mining Pool](https://www.binance.com/en/terms-binance-pool) | [NFT Staking](https://www.binance.com/en/legal/terms-nft-staking) | [On Chain Yields](https://www.binance.com/en/about-legal/terms-on-chain-yields) |
-| [Options](https://www.binance.com/en/legal/terms-options) | [OTC Terms](https://www.binance.com/en/terms-otc) | [Pay](https://www.binance.com/en/legal/terms-pay) |
-| [P2P](https://www.binance.com/en/terms-p2p) | [Sharia Earn](https://www.binance.com/en/about-legal/terms-sharia-earn) | [Simple Earn](https://www.binance.com/en/terms-simple-earn) |
-| Soft Staking | [Sol Staking](https://www.binance.com/en/about-legal/terms-sol-staking) | [Spot](https://www.binance.com/en/terms-spot) |
-| [Web3 Wallet](https://www.binance.com/en/defiwallet/term-of-use) |     |     |
+| [Auto-Invest](https://www.binance.com/en/terms-autoinvest) | BFUSD | [Buy&Sell](https://www.binance.com/en/about-legal/terms-buy-sell-crypto) |
+| [Cloud Mining](https://www.binance.com/en/terms-cloud-mining) | [Convert](https://www.binance.com/en/terms-convert) | [Crypto Loan](https://www.binance.com/en/terms-crypto-loans) |
+| [ETH Staking](https://www.binance.com/en/terms-ETH-2-0-staking) | [Fiat](https://www.binance.com/en/legal/terms-fiat) | [Fixed Rate Loan](https://www.binance.com/en/about-legal/terms-fixed-rate-loan) |
+| [Futures](https://www.binance.com/en/binance-futures-services-agreement) | [Gift Card](https://www.binance.com/en/legal/terms-gift-card) | [Launchpool](https://www.binance.com/en/about-legal/terms-launchpool) |
+| [Megadrop](https://www.binance.com/en/about-legal/terms-megadrop) | [Mining Pool](https://www.binance.com/en/terms-binance-pool) | [NFT Staking](https://www.binance.com/en/legal/terms-nft-staking) |
+| [On Chain Yields](https://www.binance.com/en/about-legal/terms-on-chain-yields) | [Options](https://www.binance.com/en/legal/terms-options) | [OTC Terms](https://www.binance.com/en/terms-otc) |
+| [Pay](https://www.binance.com/en/legal/terms-pay) | [P2P](https://www.binance.com/en/terms-p2p) | [Sharia Earn](https://www.binance.com/en/about-legal/terms-sharia-earn) |
+| [Simple Earn](https://www.binance.com/en/terms-simple-earn) | Soft Staking | [Sol Staking](https://www.binance.com/en/about-legal/terms-sol-staking) |
+| [Spot](https://www.binance.com/en/terms-spot) | [Web3 Wallet](https://www.binance.com/en/defiwallet/term-of-use) |     |
